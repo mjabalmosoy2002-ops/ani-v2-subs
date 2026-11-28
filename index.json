@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 61,
+    "total_animes": 62,
     "animes": {
         "a-gatherer-s-adventure-in-isekai": {
             "slug": "a-gatherer-s-adventure-in-isekai",
@@ -1822,6 +1822,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_8315/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_861": {
+            "slug": "sl_861",
+            "old_slug": null,
+            "title": "Charlotte",
+            "anilist_id": 20997,
+            "mal_id": 28999,
+            "aliases": [
+                "Charlotte(シャーロット)",
+                "charlotte-zhile"
+            ],
+            "synonyms": [
+                "Charlotte(シャーロット)",
+                "charlotte-zhile"
+            ],
+            "year": 2015,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_861/s1/ep_{ep}.srt"
                 }
             }
         },
