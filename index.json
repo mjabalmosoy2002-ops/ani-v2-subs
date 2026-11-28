@@ -1934,9 +1934,10 @@
             "format": "TV",
             "seasons": {
                 "s1": {
-                    "count": 1,
+                    "count": 2,
                     "episodes": [
-                        11
+                        11,
+                        12
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_8910/s1/ep_{ep}.srt"
