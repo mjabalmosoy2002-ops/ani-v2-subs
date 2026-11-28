@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 77,
+    "total_animes": 78,
     "animes": {
         "a-gatherer-s-adventure-in-isekai": {
             "slug": "a-gatherer-s-adventure-in-isekai",
@@ -1667,6 +1667,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/seirei-gensouki-spirit-chronicles-season-2/s2/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_1610": {
+            "slug": "sl_1610",
+            "old_slug": null,
+            "title": "Death Note",
+            "anilist_id": 1535,
+            "mal_id": 1535,
+            "aliases": [
+                "デスノート",
+                "death-note-fc8mq"
+            ],
+            "synonyms": [
+                "デスノート",
+                "death-note-fc8mq"
+            ],
+            "year": 2006,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_1610/s1/ep_{ep}.srt"
                 }
             }
         },
