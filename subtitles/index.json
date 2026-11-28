@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 74,
+    "total_animes": 75,
     "animes": {
         "a-gatherer-s-adventure-in-isekai": {
             "slug": "a-gatherer-s-adventure-in-isekai",
@@ -1872,6 +1872,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_6/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_6411": {
+            "slug": "sl_6411",
+            "old_slug": null,
+            "title": "Harem in the Labyrinth of Another World Specials",
+            "anilist_id": 151632,
+            "mal_id": 52281,
+            "aliases": [
+                "異世界迷宮でハーレムを",
+                "harem-in-the-labyrinth-of-another-world-specials-znwoo"
+            ],
+            "synonyms": [
+                "異世界迷宮でハーレムを",
+                "harem-in-the-labyrinth-of-another-world-specials-znwoo"
+            ],
+            "year": 2022,
+            "release_year": null,
+            "duration": null,
+            "format": "Special",
+            "seasons": {
+                "special_s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_6411/special/s1/ep_{ep}.srt"
                 }
             }
         },
