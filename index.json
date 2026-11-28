@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 73,
+    "total_animes": 74,
     "animes": {
         "a-gatherer-s-adventure-in-isekai": {
             "slug": "a-gatherer-s-adventure-in-isekai",
@@ -1813,6 +1813,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_5257/special/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_5845": {
+            "slug": "sl_5845",
+            "old_slug": null,
+            "title": "Mother of the Goddess’ Dormitory",
+            "anilist_id": 117989,
+            "mal_id": 41812,
+            "aliases": [
+                "女神寮の寮母くん。",
+                "mother-of-the-goddess-dormitory-nv4li"
+            ],
+            "synonyms": [
+                "女神寮の寮母くん。",
+                "mother-of-the-goddess-dormitory-nv4li"
+            ],
+            "year": 2021,
+            "release_year": null,
+            "duration": 24,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        10
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_5845/s1/ep_{ep}.srt"
                 }
             }
         },
