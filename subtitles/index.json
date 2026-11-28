@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 70,
+    "total_animes": 71,
     "animes": {
         "a-gatherer-s-adventure-in-isekai": {
             "slug": "a-gatherer-s-adventure-in-isekai",
@@ -1637,6 +1637,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/seirei-gensouki-spirit-chronicles-season-2/s2/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_3686": {
+            "slug": "sl_3686",
+            "old_slug": null,
+            "title": "Astarotte's Toy EX",
+            "anilist_id": 10582,
+            "mal_id": 10582,
+            "aliases": [
+                "アスタロッテのおもちゃ! EX",
+                "astarotte-s-toy-ex-u8jop"
+            ],
+            "synonyms": [
+                "アスタロッテのおもちゃ! EX",
+                "astarotte-s-toy-ex-u8jop"
+            ],
+            "year": 2011,
+            "release_year": null,
+            "duration": null,
+            "format": "OVA",
+            "seasons": {
+                "special_s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_3686/special/s1/ep_{ep}.srt"
                 }
             }
         },
