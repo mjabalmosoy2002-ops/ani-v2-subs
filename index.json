@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 83,
+    "total_animes": 84,
     "animes": {
         "a-gatherer-s-adventure-in-isekai": {
             "slug": "a-gatherer-s-adventure-in-isekai",
@@ -832,6 +832,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/full-clearing-another-world-under-a-goddess-with-zero-believers/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "fx-fighter-kurumi-chan": {
+            "slug": "fx-fighter-kurumi-chan",
+            "old_slug": null,
+            "title": "FX Fighter Kurumi-chan",
+            "anilist_id": 206401,
+            "mal_id": 63337,
+            "aliases": [
+                "FX Senshi Kurumi-chan",
+                "FX戦士くるみちゃん"
+            ],
+            "synonyms": [
+                "FX Senshi Kurumi-chan",
+                "FX戦士くるみちゃん"
+            ],
+            "year": 2026,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/fx-fighter-kurumi-chan/s1/ep_{ep}.srt"
                 }
             }
         },
