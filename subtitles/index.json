@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 78,
+    "total_animes": 79,
     "animes": {
         "a-gatherer-s-adventure-in-isekai": {
             "slug": "a-gatherer-s-adventure-in-isekai",
@@ -1697,6 +1697,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_1610/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_1639": {
+            "slug": "sl_1639",
+            "old_slug": null,
+            "title": "Berserk",
+            "anilist_id": 33,
+            "mal_id": 33,
+            "aliases": [
+                "剣風伝奇ベルセルク",
+                "berserk-1997-pzaxm"
+            ],
+            "synonyms": [
+                "剣風伝奇ベルセルク",
+                "berserk-1997-pzaxm"
+            ],
+            "year": 1997,
+            "release_year": null,
+            "duration": 25,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_1639/s1/ep_{ep}.srt"
                 }
             }
         },
