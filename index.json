@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 65,
+    "total_animes": 66,
     "animes": {
         "a-gatherer-s-adventure-in-isekai": {
             "slug": "a-gatherer-s-adventure-in-isekai",
@@ -1638,6 +1638,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_4425/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_5216": {
+            "slug": "sl_5216",
+            "old_slug": null,
+            "title": "Maken-Ki! Two",
+            "anilist_id": 15565,
+            "mal_id": 15565,
+            "aliases": [
+                "マケン姫っ!通",
+                "maken-ki-two-mrwto"
+            ],
+            "synonyms": [
+                "マケン姫っ!通",
+                "maken-ki-two-mrwto"
+            ],
+            "year": 2014,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_5216/s1/ep_{ep}.srt"
                 }
             }
         },
