@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 71,
+    "total_animes": 72,
     "animes": {
         "a-gatherer-s-adventure-in-isekai": {
             "slug": "a-gatherer-s-adventure-in-isekai",
@@ -1286,6 +1286,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/my-classmate-s-a-sexy-actress-and-now-we-live-together/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "my-life-as-inukai-san-s-dog": {
+            "slug": "my-life-as-inukai-san-s-dog",
+            "old_slug": null,
+            "title": "My Life as Inukai-san’s Dog OVA",
+            "anilist_id": 159807,
+            "mal_id": 54225,
+            "aliases": [
+                "Inu ni Nattara Suki na Hito ni Hirowareta. OVA",
+                "犬になったら好きな人に拾われた。OVA"
+            ],
+            "synonyms": [
+                "Inu ni Nattara Suki na Hito ni Hirowareta. OVA",
+                "犬になったら好きな人に拾われた。OVA"
+            ],
+            "year": 2023,
+            "release_year": null,
+            "duration": null,
+            "format": "OVA",
+            "seasons": {
+                "special_s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/my-life-as-inukai-san-s-dog/special/s1/ep_{ep}.srt"
                 }
             }
         },
