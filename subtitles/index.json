@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 67,
+    "total_animes": 68,
     "animes": {
         "a-gatherer-s-adventure-in-isekai": {
             "slug": "a-gatherer-s-adventure-in-isekai",
@@ -1697,6 +1697,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_5216/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_5257": {
+            "slug": "sl_5257",
+            "old_slug": null,
+            "title": "Manyuu Hikenchou Specials",
+            "anilist_id": 10845,
+            "mal_id": 10845,
+            "aliases": [
+                "魔乳秘剣帖 美乳鍛錬法・乳研ぎ",
+                "manyuu-hikenchou-specials-z1qbj"
+            ],
+            "synonyms": [
+                "魔乳秘剣帖 美乳鍛錬法・乳研ぎ",
+                "manyuu-hikenchou-specials-z1qbj"
+            ],
+            "year": 2011,
+            "release_year": null,
+            "duration": null,
+            "format": "Special",
+            "seasons": {
+                "special_s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_5257/special/s1/ep_{ep}.srt"
                 }
             }
         },
