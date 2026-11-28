@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 66,
+    "total_animes": 67,
     "animes": {
         "a-gatherer-s-adventure-in-isekai": {
             "slug": "a-gatherer-s-adventure-in-isekai",
@@ -1608,6 +1608,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/seirei-gensouki-spirit-chronicles-season-2/s2/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_3762": {
+            "slug": "sl_3762",
+            "old_slug": null,
+            "title": "High School of the Dead: Drifters of the Dead",
+            "anilist_id": 9515,
+            "mal_id": 9515,
+            "aliases": [
+                "学園黙示録HIGHSCHOOL OF THE DEAD ドリフターズ・オブ・ザ・デッド",
+                "highschool-of-the-dead-drifters-of-the-dead-f5jv9"
+            ],
+            "synonyms": [
+                "学園黙示録HIGHSCHOOL OF THE DEAD ドリフターズ・オブ・ザ・デッド",
+                "highschool-of-the-dead-drifters-of-the-dead-f5jv9"
+            ],
+            "year": 2011,
+            "release_year": null,
+            "duration": 16,
+            "format": "OVA",
+            "seasons": {
+                "special_s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_3762/special/s1/ep_{ep}.srt"
                 }
             }
         },
