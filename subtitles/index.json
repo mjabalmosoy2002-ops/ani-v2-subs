@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 64,
+    "total_animes": 65,
     "animes": {
         "a-gatherer-s-adventure-in-isekai": {
             "slug": "a-gatherer-s-adventure-in-isekai",
@@ -1911,6 +1911,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_8838/s3/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_8910": {
+            "slug": "sl_8910",
+            "old_slug": null,
+            "title": "KAMUI ---He's behind you",
+            "anilist_id": 207674,
+            "mal_id": 63468,
+            "aliases": [
+                "うしろの正面カムイさん",
+                "ushiro-no-shoumen-kamui-san-1f2b5"
+            ],
+            "synonyms": [
+                "うしろの正面カムイさん",
+                "ushiro-no-shoumen-kamui-san-1f2b5"
+            ],
+            "year": 2026,
+            "release_year": null,
+            "duration": 12,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        11
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_8910/s1/ep_{ep}.srt"
                 }
             }
         },
