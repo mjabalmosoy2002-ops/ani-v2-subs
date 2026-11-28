@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 69,
+    "total_animes": 70,
     "animes": {
         "a-gatherer-s-adventure-in-isekai": {
             "slug": "a-gatherer-s-adventure-in-isekai",
@@ -1907,6 +1907,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_6905/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_7263": {
+            "slug": "sl_7263",
+            "old_slug": null,
+            "title": "Issho ni Training: Training with Hinako",
+            "anilist_id": 6392,
+            "mal_id": 6392,
+            "aliases": [
+                "いっしょにとれーにんぐ",
+                "issho-ni-training-training-with-hinako-rbeo1"
+            ],
+            "synonyms": [
+                "いっしょにとれーにんぐ",
+                "issho-ni-training-training-with-hinako-rbeo1"
+            ],
+            "year": 2009,
+            "release_year": null,
+            "duration": null,
+            "format": "OVA",
+            "seasons": {
+                "special_s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_7263/special/s1/ep_{ep}.srt"
                 }
             }
         },
