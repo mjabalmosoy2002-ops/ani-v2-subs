@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 72,
+    "total_animes": 73,
     "animes": {
         "a-gatherer-s-adventure-in-isekai": {
             "slug": "a-gatherer-s-adventure-in-isekai",
@@ -2313,6 +2313,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/the-lonely-snow-widow-and-the-cursed-ring/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "the-testament-of-sister-new-devil-burst-tojo-basara-s-perfectly-peaceful-daily-life": {
+            "slug": "the-testament-of-sister-new-devil-burst-tojo-basara-s-perfectly-peaceful-daily-life",
+            "old_slug": null,
+            "title": "The Testament of Sister New Devil BURST: Tojo Basara’s Perfectly Peaceful Daily Life",
+            "anilist_id": 21489,
+            "mal_id": 30365,
+            "aliases": [
+                "Shinmai Maou no Testament: BURST - Toujou Basara no Shigoku Heiwa na Nichijou",
+                "新妹魔王の契約者 BURST 東城刃更の至極平和な日常"
+            ],
+            "synonyms": [
+                "Shinmai Maou no Testament: BURST - Toujou Basara no Shigoku Heiwa na Nichijou",
+                "新妹魔王の契約者 BURST 東城刃更の至極平和な日常"
+            ],
+            "year": 2016,
+            "release_year": null,
+            "duration": null,
+            "format": "OVA",
+            "seasons": {
+                "special_s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/the-testament-of-sister-new-devil-burst-tojo-basara-s-perfectly-peaceful-daily-life/special/s1/ep_{ep}.srt"
                 }
             }
         },
