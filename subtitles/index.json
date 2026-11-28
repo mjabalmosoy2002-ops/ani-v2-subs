@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 82,
+    "total_animes": 83,
     "animes": {
         "a-gatherer-s-adventure-in-isekai": {
             "slug": "a-gatherer-s-adventure-in-isekai",
@@ -2047,6 +2047,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_6411/special/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_6473": {
+            "slug": "sl_6473",
+            "old_slug": null,
+            "title": "Hell's Paradise",
+            "anilist_id": 128893,
+            "mal_id": 46569,
+            "aliases": [
+                "地獄楽",
+                "hell-s-paradise-rpr7y"
+            ],
+            "synonyms": [
+                "地獄楽",
+                "hell-s-paradise-rpr7y"
+            ],
+            "year": 2023,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_6473/s1/ep_{ep}.srt"
                 }
             }
         },
