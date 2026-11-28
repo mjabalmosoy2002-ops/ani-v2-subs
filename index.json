@@ -1127,12 +1127,13 @@
             "year": 2026,
             "release_year": null,
             "duration": null,
-            "format": null,
+            "format": "TV",
             "seasons": {
                 "s1": {
-                    "count": 1,
+                    "count": 2,
                     "episodes": [
-                        2
+                        2,
+                        9
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/kashita-maryoku-wa-revo-barai-de-kyousei-choushuu/s1/ep_{ep}.srt"
