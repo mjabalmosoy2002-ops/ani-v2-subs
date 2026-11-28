@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 63,
+    "total_animes": 64,
     "animes": {
         "a-gatherer-s-adventure-in-isekai": {
             "slug": "a-gatherer-s-adventure-in-isekai",
@@ -1228,6 +1228,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/mission-yozakura-family-season-2/s2/ep_{ep}.srt"
+                }
+            }
+        },
+        "my-classmate-s-a-sexy-actress-and-now-we-live-together": {
+            "slug": "my-classmate-s-a-sexy-actress-and-now-we-live-together",
+            "old_slug": null,
+            "title": "My Classmate’s a Sexy Actress, and Now We Live Together?!",
+            "anilist_id": 208685,
+            "mal_id": 63619,
+            "aliases": [
+                "Onaji Zemi no Someya-san ga Sexy Joyuu Datta Hanashi.",
+                "同じゼミの染谷さんがセクシー女優だった話。"
+            ],
+            "synonyms": [
+                "Onaji Zemi no Someya-san ga Sexy Joyuu Datta Hanashi.",
+                "同じゼミの染谷さんがセクシー女優だった話。"
+            ],
+            "year": 2026,
+            "release_year": null,
+            "duration": null,
+            "format": "ONA",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        4
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/my-classmate-s-a-sexy-actress-and-now-we-live-together/s1/ep_{ep}.srt"
                 }
             }
         },
