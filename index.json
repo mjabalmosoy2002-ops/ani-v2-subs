@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 84,
+    "total_animes": 85,
     "animes": {
         "a-gatherer-s-adventure-in-isekai": {
             "slug": "a-gatherer-s-adventure-in-isekai",
@@ -2260,6 +2260,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_7263/special/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_7906": {
+            "slug": "sl_7906",
+            "old_slug": null,
+            "title": "Lord of Mysteries",
+            "anilist_id": 137667,
+            "mal_id": 49818,
+            "aliases": [
+                "诡秘之主 小丑篇",
+                "lord-of-mysteries-06k01"
+            ],
+            "synonyms": [
+                "诡秘之主 小丑篇",
+                "lord-of-mysteries-06k01"
+            ],
+            "year": 2025,
+            "release_year": null,
+            "duration": null,
+            "format": "ONA",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_7906/s1/ep_{ep}.srt"
                 }
             }
         },
