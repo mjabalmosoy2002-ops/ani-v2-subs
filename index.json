@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 75,
+    "total_animes": 76,
     "animes": {
         "a-gatherer-s-adventure-in-isekai": {
             "slug": "a-gatherer-s-adventure-in-isekai",
@@ -2113,6 +2113,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_8315/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_857": {
+            "slug": "sl_857",
+            "old_slug": null,
+            "title": "Fairy Tail Series 2",
+            "anilist_id": 20626,
+            "mal_id": 22043,
+            "aliases": [
+                "FAIRY TAIL(フェアリーテイル)",
+                "fairy-tail-series-2-i4lg1"
+            ],
+            "synonyms": [
+                "FAIRY TAIL(フェアリーテイル)",
+                "fairy-tail-series-2-i4lg1"
+            ],
+            "year": 2014,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        46
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_857/s1/ep_{ep}.srt"
                 }
             }
         },
