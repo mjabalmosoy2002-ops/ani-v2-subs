@@ -2390,9 +2390,10 @@
             "format": "ONA",
             "seasons": {
                 "s4": {
-                    "count": 1,
+                    "count": 2,
                     "episodes": [
-                        2
+                        2,
+                        3
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_6365/s4/ep_{ep}.srt"
