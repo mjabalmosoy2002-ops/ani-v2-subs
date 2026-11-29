@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 96,
+    "total_animes": 97,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -1228,6 +1228,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/kashita-maryoku-wa-revo-barai-de-kyousei-choushuu/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "magic-knight-rayearth-2026": {
+            "slug": "magic-knight-rayearth-2026",
+            "old_slug": null,
+            "title": "Magic Knight Rayearth (2026)",
+            "anilist_id": 178868,
+            "mal_id": 59204,
+            "aliases": [
+                "魔法騎士レイアース (2026)",
+                "Magical Knight Rayearth New Project"
+            ],
+            "synonyms": [
+                "魔法騎士レイアース (2026)",
+                "Magical Knight Rayearth New Project"
+            ],
+            "year": 2026,
+            "release_year": null,
+            "duration": 23,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/magic-knight-rayearth-2026/s1/ep_{ep}.srt"
                 }
             }
         },
