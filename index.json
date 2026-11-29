@@ -2506,11 +2506,12 @@
             "format": "TV",
             "seasons": {
                 "s1": {
-                    "count": 4,
+                    "count": 5,
                     "episodes": [
                         1,
                         2,
                         9,
+                        10,
                         11
                     ],
                     "missing": [],
