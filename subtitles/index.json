@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 103,
+    "total_animes": 104,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -3004,6 +3004,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_8910/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_934": {
+            "slug": "sl_934",
+            "old_slug": null,
+            "title": "Devilman: Crybaby",
+            "anilist_id": 98460,
+            "mal_id": 35120,
+            "aliases": [
+                "DEVILMAN crybaby",
+                "devilman-crybaby-pqu4u"
+            ],
+            "synonyms": [
+                "DEVILMAN crybaby",
+                "devilman-crybaby-pqu4u"
+            ],
+            "year": 2018,
+            "release_year": null,
+            "duration": null,
+            "format": "ONA",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_934/s1/ep_{ep}.srt"
                 }
             }
         },
