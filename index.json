@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 109,
+    "total_animes": 110,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -2734,6 +2734,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_7457/s2/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_7460": {
+            "slug": "sl_7460",
+            "old_slug": null,
+            "title": "Zenshu",
+            "anilist_id": 176273,
+            "mal_id": 58502,
+            "aliases": [
+                "全修。",
+                "zenshu-xwiaj"
+            ],
+            "synonyms": [
+                "全修。",
+                "zenshu-xwiaj"
+            ],
+            "year": 2025,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_7460/s1/ep_{ep}.srt"
                 }
             }
         },
