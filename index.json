@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 85,
+    "total_animes": 86,
     "animes": {
         "a-gatherer-s-adventure-in-isekai": {
             "slug": "a-gatherer-s-adventure-in-isekai",
@@ -1348,6 +1348,37 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/my-life-as-inukai-san-s-dog/special/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "narumi-no-heijitsu": {
+            "slug": "narumi-no-heijitsu",
+            "old_slug": null,
+            "title": "Narumi no Heijitsu",
+            "anilist_id": 204431,
+            "mal_id": 63138,
+            "aliases": [
+                "Kaijuu 8-gou: Narumi no Heijitsu",
+                "怪獣８号 鳴海の平日",
+                "Narumi's Week at Work"
+            ],
+            "synonyms": [
+                "Kaijuu 8-gou: Narumi no Heijitsu",
+                "怪獣８号 鳴海の平日",
+                "Narumi's Week at Work"
+            ],
+            "year": 2026,
+            "release_year": null,
+            "duration": null,
+            "format": "SPECIAL",
+            "seasons": {
+                "special_s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/narumi-no-heijitsu/special/s1/ep_{ep}.srt"
                 }
             }
         },
