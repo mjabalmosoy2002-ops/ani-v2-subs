@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 105,
+    "total_animes": 106,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -2701,6 +2701,37 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_7263/special/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_7457": {
+            "slug": "sl_7457",
+            "old_slug": null,
+            "title": "Solo Leveling Season 2 -Arise from the Shadow-",
+            "anilist_id": 176496,
+            "mal_id": 58567,
+            "aliases": [
+                "俺だけレベルアップな件 Season 2 -Arise from the Shadow-",
+                "solo-leveling-season-2-arise-from-the-shadow-3eukp",
+                "Solo Leveling Season 2: Arise from the Shadow"
+            ],
+            "synonyms": [
+                "俺だけレベルアップな件 Season 2 -Arise from the Shadow-",
+                "solo-leveling-season-2-arise-from-the-shadow-3eukp",
+                "Solo Leveling Season 2: Arise from the Shadow"
+            ],
+            "year": 2025,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s2": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_7457/s2/ep_{ep}.srt"
                 }
             }
         },
