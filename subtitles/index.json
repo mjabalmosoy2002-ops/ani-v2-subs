@@ -1221,10 +1221,11 @@
             "format": "TV",
             "seasons": {
                 "s1": {
-                    "count": 3,
+                    "count": 4,
                     "episodes": [
                         1,
                         2,
+                        8,
                         9
                     ],
                     "missing": [],
