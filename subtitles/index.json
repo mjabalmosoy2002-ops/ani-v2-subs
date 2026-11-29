@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 99,
+    "total_animes": 100,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -2728,6 +2728,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_861/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_8715": {
+            "slug": "sl_8715",
+            "old_slug": null,
+            "title": "Witch Hat Atelier",
+            "anilist_id": 147105,
+            "mal_id": 51553,
+            "aliases": [
+                "Tongari Boushi no Atelier",
+                "witch-hat-atelier-ikmut"
+            ],
+            "synonyms": [
+                "Tongari Boushi no Atelier",
+                "witch-hat-atelier-ikmut"
+            ],
+            "year": 2026,
+            "release_year": null,
+            "duration": 24,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_8715/s1/ep_{ep}.srt"
                 }
             }
         },
