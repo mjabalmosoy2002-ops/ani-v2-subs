@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 102,
+    "total_animes": 103,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -1856,6 +1856,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_1103/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_1221": {
+            "slug": "sl_1221",
+            "old_slug": null,
+            "title": "D.Gray-man",
+            "anilist_id": 1482,
+            "mal_id": 1482,
+            "aliases": [
+                "ディー・グレイマン",
+                "d-gray-man-3hhdl"
+            ],
+            "synonyms": [
+                "ディー・グレイマン",
+                "d-gray-man-3hhdl"
+            ],
+            "year": 2006,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        2
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_1221/s1/ep_{ep}.srt"
                 }
             }
         },
