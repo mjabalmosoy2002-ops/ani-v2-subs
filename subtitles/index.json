@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 100,
+    "total_animes": 101,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -2426,6 +2426,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_6473/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_6489": {
+            "slug": "sl_6489",
+            "old_slug": null,
+            "title": "The Tunnel to Summer, the Exit of Goodbyes",
+            "anilist_id": 142769,
+            "mal_id": 50593,
+            "aliases": [
+                "夏へのトンネル、さよならの出口",
+                "the-tunnel-to-summer-the-exit-of-goodbye-gdf60"
+            ],
+            "synonyms": [
+                "夏へのトンネル、さよならの出口",
+                "the-tunnel-to-summer-the-exit-of-goodbye-gdf60"
+            ],
+            "year": 2022,
+            "release_year": null,
+            "duration": 83,
+            "format": "Movie",
+            "seasons": {
+                "movie": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_6489/movie/ep_{ep}.srt"
                 }
             }
         },
