@@ -215,13 +215,14 @@
             ],
             "year": 2026,
             "release_year": null,
-            "duration": null,
-            "format": null,
+            "duration": 24,
+            "format": "TV",
             "seasons": {
                 "s2": {
-                    "count": 1,
+                    "count": 2,
                     "episodes": [
-                        1
+                        1,
+                        9
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/aoashi-2nd-season/s2/ep_{ep}.srt"
