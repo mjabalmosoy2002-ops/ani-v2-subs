@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 98,
+    "total_animes": 99,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -2758,6 +2758,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_8838/s3/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_8866": {
+            "slug": "sl_8866",
+            "old_slug": null,
+            "title": "Clevatess Season 2",
+            "anilist_id": 198946,
+            "mal_id": 62513,
+            "aliases": [
+                "Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou",
+                "clevatess-season-2"
+            ],
+            "synonyms": [
+                "Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou",
+                "clevatess-season-2"
+            ],
+            "year": 2026,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s2": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_8866/s2/ep_{ep}.srt"
                 }
             }
         },
