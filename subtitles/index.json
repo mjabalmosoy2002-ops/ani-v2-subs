@@ -853,10 +853,10 @@
             "year": 2026,
             "release_year": null,
             "duration": null,
-            "format": null,
+            "format": "TV",
             "seasons": {
                 "s1": {
-                    "count": 7,
+                    "count": 8,
                     "episodes": [
                         1,
                         2,
@@ -864,7 +864,8 @@
                         4,
                         5,
                         6,
-                        7
+                        7,
+                        8
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/full-clearing-another-world-under-a-goddess-with-zero-believers/s1/ep_{ep}.srt"
