@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 106,
+    "total_animes": 107,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -2965,6 +2965,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_8838/s3/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_8854": {
+            "slug": "sl_8854",
+            "old_slug": null,
+            "title": "Link Click Season 3",
+            "anilist_id": 191832,
+            "mal_id": 61607,
+            "aliases": [
+                "时光代理人 第三季",
+                "shiguang-dailiren-iii"
+            ],
+            "synonyms": [
+                "时光代理人 第三季",
+                "shiguang-dailiren-iii"
+            ],
+            "year": 2026,
+            "release_year": null,
+            "duration": 21,
+            "format": "ONA",
+            "seasons": {
+                "s3": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_8854/s3/ep_{ep}.srt"
                 }
             }
         },
