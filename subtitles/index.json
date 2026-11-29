@@ -211,9 +211,10 @@
             "format": null,
             "seasons": {
                 "s2": {
-                    "count": 1,
+                    "count": 2,
                     "episodes": [
-                        5
+                        5,
+                        6
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/aoashi/s2/ep_{ep}.srt"
