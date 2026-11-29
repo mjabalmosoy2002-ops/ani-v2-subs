@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 86,
+    "total_animes": 87,
     "animes": {
         "a-gatherer-s-adventure-in-isekai": {
             "slug": "a-gatherer-s-adventure-in-isekai",
@@ -2477,6 +2477,33 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_8838/s3/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_8905": {
+            "slug": "sl_8905",
+            "old_slug": null,
+            "title": "Yani Neko",
+            "anilist_id": 207141,
+            "mal_id": 63403,
+            "aliases": [
+                "chainsmoker-cat"
+            ],
+            "synonyms": [
+                "chainsmoker-cat"
+            ],
+            "year": 2026,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        2
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_8905/s1/ep_{ep}.srt"
                 }
             }
         },
