@@ -2742,11 +2742,27 @@
             "mal_id": 51553,
             "aliases": [
                 "Tongari Boushi no Atelier",
-                "witch-hat-atelier-ikmut"
+                "witch-hat-atelier-ikmut",
+                "とんがり帽子のアトリエ",
+                "Atelier of Witch Hat",
+                "จอมเวทฝึกหัดกับหมวกมหัศจรรย์",
+                "Atelier spiczastych kapeluszy",
+                "Cadı Şapkası Atölyesi",
+                "L'Atelier des Sorciers",
+                "Xưởng Phép Thuật",
+                "Ателье колдовских колпаков"
             ],
             "synonyms": [
                 "Tongari Boushi no Atelier",
-                "witch-hat-atelier-ikmut"
+                "witch-hat-atelier-ikmut",
+                "とんがり帽子のアトリエ",
+                "Atelier of Witch Hat",
+                "จอมเวทฝึกหัดกับหมวกมหัศจรรย์",
+                "Atelier spiczastych kapeluszy",
+                "Cadı Şapkası Atölyesi",
+                "L'Atelier des Sorciers",
+                "Xưởng Phép Thuật",
+                "Ателье колдовских колпаков"
             ],
             "year": 2026,
             "release_year": null,
@@ -2754,9 +2770,10 @@
             "format": "TV",
             "seasons": {
                 "s1": {
-                    "count": 2,
+                    "count": 3,
                     "episodes": [
                         1,
+                        2,
                         13
                     ],
                     "missing": [],
