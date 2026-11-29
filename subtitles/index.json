@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 92,
+    "total_animes": 93,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -2203,6 +2203,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_6/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_6191": {
+            "slug": "sl_6191",
+            "old_slug": null,
+            "title": "Kengan Ashura 2nd Season Part 2",
+            "anilist_id": 169692,
+            "mal_id": 56704,
+            "aliases": [
+                "ケンガンアシュラ art 2",
+                "kengan-ashura-2nd-season-part-2-m2m4b"
+            ],
+            "synonyms": [
+                "ケンガンアシュラ art 2",
+                "kengan-ashura-2nd-season-part-2-m2m4b"
+            ],
+            "year": 2024,
+            "release_year": null,
+            "duration": null,
+            "format": "ONA",
+            "seasons": {
+                "s2": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_6191/s2/ep_{ep}.srt"
                 }
             }
         },
