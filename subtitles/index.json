@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 108,
+    "total_animes": 109,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -2763,6 +2763,33 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_7906/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_8194": {
+            "slug": "sl_8194",
+            "old_slug": null,
+            "title": "Digimon Beatbreak",
+            "anilist_id": 188388,
+            "mal_id": 61269,
+            "aliases": [
+                "digimon-beatbreak-u2o7s"
+            ],
+            "synonyms": [
+                "digimon-beatbreak-u2o7s"
+            ],
+            "year": 2025,
+            "release_year": null,
+            "duration": 24,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_8194/s1/ep_{ep}.srt"
                 }
             }
         },
