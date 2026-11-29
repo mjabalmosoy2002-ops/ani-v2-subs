@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 88,
+    "total_animes": 89,
     "animes": {
         "a-gatherer-s-adventure-in-isekai": {
             "slug": "a-gatherer-s-adventure-in-isekai",
@@ -2608,6 +2608,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/squishy-black-clover/special/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "tales-of-demon-and-god": {
+            "slug": "tales-of-demon-and-god",
+            "old_slug": null,
+            "title": "Tales of Demon and God 8th Season",
+            "anilist_id": 178351,
+            "mal_id": 58744,
+            "aliases": [
+                "妖神记 第8季",
+                "Yao Shen Ji 8"
+            ],
+            "synonyms": [
+                "妖神记 第8季",
+                "Yao Shen Ji 8"
+            ],
+            "year": 2024,
+            "release_year": null,
+            "duration": null,
+            "format": "ONA",
+            "seasons": {
+                "s8": {
+                    "count": 1,
+                    "episodes": [
+                        28
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/tales-of-demon-and-god/s8/ep_{ep}.srt"
                 }
             }
         },
