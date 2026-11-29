@@ -1879,10 +1879,11 @@
             "format": "TV",
             "seasons": {
                 "s1": {
-                    "count": 2,
+                    "count": 3,
                     "episodes": [
                         2,
-                        4
+                        4,
+                        5
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_1221/s1/ep_{ep}.srt"
