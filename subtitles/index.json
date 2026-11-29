@@ -2126,21 +2126,26 @@
             "mal_id": 42668,
             "aliases": [
                 "体操ザムライ",
-                "taiso-samurai-ejzr0"
+                "taiso-samurai-ejzr0",
+                "Taisou Zamurai",
+                "The Gymnastics Samurai"
             ],
             "synonyms": [
                 "体操ザムライ",
-                "taiso-samurai-ejzr0"
+                "taiso-samurai-ejzr0",
+                "Taisou Zamurai",
+                "The Gymnastics Samurai"
             ],
             "year": 2020,
             "release_year": null,
-            "duration": null,
+            "duration": 23,
             "format": "TV",
             "seasons": {
                 "s1": {
-                    "count": 1,
+                    "count": 2,
                     "episodes": [
-                        1
+                        1,
+                        2
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_5670/s1/ep_{ep}.srt"
