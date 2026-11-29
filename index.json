@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 101,
+    "total_animes": 102,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -2367,6 +2367,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_6330/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_6365": {
+            "slug": "sl_6365",
+            "old_slug": null,
+            "title": "Immortality 4th Season",
+            "anilist_id": 179844,
+            "mal_id": 59398,
+            "aliases": [
+                "永生之海噬仙灵",
+                "immortality-4th-season-nk4cv"
+            ],
+            "synonyms": [
+                "永生之海噬仙灵",
+                "immortality-4th-season-nk4cv"
+            ],
+            "year": 2024,
+            "release_year": null,
+            "duration": null,
+            "format": "ONA",
+            "seasons": {
+                "s4": {
+                    "count": 1,
+                    "episodes": [
+                        2
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_6365/s4/ep_{ep}.srt"
                 }
             }
         },
