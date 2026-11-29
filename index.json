@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 97,
+    "total_animes": 98,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -1853,6 +1853,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_1103/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_1386": {
+            "slug": "sl_1386",
+            "old_slug": null,
+            "title": "Rascal Does Not Dream of Bunny Girl Senpai",
+            "anilist_id": 101291,
+            "mal_id": 37450,
+            "aliases": [
+                "青春ブタ野郎はバニーガール先輩の夢を見ない",
+                "rascal-does-not-dream-of-bunny-girl-senpai-iibbs"
+            ],
+            "synonyms": [
+                "青春ブタ野郎はバニーガール先輩の夢を見ない",
+                "rascal-does-not-dream-of-bunny-girl-senpai-iibbs"
+            ],
+            "year": 2018,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_1386/s1/ep_{ep}.srt"
                 }
             }
         },
