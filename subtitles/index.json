@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 91,
+    "total_animes": 92,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -2115,6 +2115,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_5257/special/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_5670": {
+            "slug": "sl_5670",
+            "old_slug": null,
+            "title": "Taiso Samurai",
+            "anilist_id": 122807,
+            "mal_id": 42668,
+            "aliases": [
+                "体操ザムライ",
+                "taiso-samurai-ejzr0"
+            ],
+            "synonyms": [
+                "体操ザムライ",
+                "taiso-samurai-ejzr0"
+            ],
+            "year": 2020,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_5670/s1/ep_{ep}.srt"
                 }
             }
         },
