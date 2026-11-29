@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 94,
+    "total_animes": 95,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -2238,6 +2238,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_6191/s2/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_6330": {
+            "slug": "sl_6330",
+            "old_slug": null,
+            "title": "Alya Sometimes Hides Her Feelings in Russian",
+            "anilist_id": 162804,
+            "mal_id": 54744,
+            "aliases": [
+                "時々ボソッとロシア語でデレる隣のアーリャさん",
+                "alya-sometimes-hides-her-feelings-in-russian-wij75"
+            ],
+            "synonyms": [
+                "時々ボソッとロシア語でデレる隣のアーリャさん",
+                "alya-sometimes-hides-her-feelings-in-russian-wij75"
+            ],
+            "year": 2024,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_6330/s1/ep_{ep}.srt"
                 }
             }
         },
