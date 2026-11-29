@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 87,
+    "total_animes": 88,
     "animes": {
         "a-gatherer-s-adventure-in-isekai": {
             "slug": "a-gatherer-s-adventure-in-isekai",
@@ -1793,6 +1793,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_1610/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_1628": {
+            "slug": "sl_1628",
+            "old_slug": null,
+            "title": "anohana: The Flower We Saw That Day",
+            "anilist_id": 9989,
+            "mal_id": 9989,
+            "aliases": [
+                "あの日見た花の名前を僕達はまだ知らない。",
+                "anohana-the-flower-we-saw-that-day-ermnu"
+            ],
+            "synonyms": [
+                "あの日見た花の名前を僕達はまだ知らない。",
+                "anohana-the-flower-we-saw-that-day-ermnu"
+            ],
+            "year": 2011,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_1628/s1/ep_{ep}.srt"
                 }
             }
         },
