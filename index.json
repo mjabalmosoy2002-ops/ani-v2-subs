@@ -1,7 +1,36 @@
 {
     "schema_version": 4,
-    "total_animes": 90,
+    "total_animes": 91,
     "animes": {
+        "a-certain-dark-item": {
+            "slug": "a-certain-dark-item",
+            "old_slug": null,
+            "title": "A Certain Dark Item",
+            "anilist_id": 186742,
+            "mal_id": 61014,
+            "aliases": [
+                "Toaru Anbu no ITEM",
+                "とある暗部の少女共棲"
+            ],
+            "synonyms": [
+                "Toaru Anbu no ITEM",
+                "とある暗部の少女共棲"
+            ],
+            "year": 2026,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/a-certain-dark-item/s1/ep_{ep}.srt"
+                }
+            }
+        },
         "a-gatherer-s-adventure-in-isekai": {
             "slug": "a-gatherer-s-adventure-in-isekai",
             "old_slug": null,
