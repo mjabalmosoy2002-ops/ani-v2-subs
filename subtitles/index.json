@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 89,
+    "total_animes": 90,
     "animes": {
         "a-gatherer-s-adventure-in-isekai": {
             "slug": "a-gatherer-s-adventure-in-isekai",
@@ -1881,6 +1881,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_2121/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_2421": {
+            "slug": "sl_2421",
+            "old_slug": null,
+            "title": "The Pilot's Love Song",
+            "anilist_id": 19117,
+            "mal_id": 19117,
+            "aliases": [
+                "とある飛空士への恋歌",
+                "the-pilot-s-love-song-l2dgh"
+            ],
+            "synonyms": [
+                "とある飛空士への恋歌",
+                "the-pilot-s-love-song-l2dgh"
+            ],
+            "year": 2014,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        2
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_2421/s1/ep_{ep}.srt"
                 }
             }
         },
