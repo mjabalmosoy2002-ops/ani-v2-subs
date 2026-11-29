@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 95,
+    "total_animes": 96,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -194,6 +194,29 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/ao-ashi/s2/ep_{ep}.srt"
+                }
+            }
+        },
+        "aoashi": {
+            "slug": "aoashi",
+            "old_slug": null,
+            "title": "Aoashi Season 2",
+            "anilist_id": null,
+            "mal_id": null,
+            "aliases": [],
+            "synonyms": [],
+            "year": null,
+            "release_year": null,
+            "duration": null,
+            "format": null,
+            "seasons": {
+                "s2": {
+                    "count": 1,
+                    "episodes": [
+                        5
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/aoashi/s2/ep_{ep}.srt"
                 }
             }
         },
