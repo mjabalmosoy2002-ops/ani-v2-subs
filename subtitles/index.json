@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 118,
+    "total_animes": 119,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -1437,6 +1437,33 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/magicalexplorer/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "mahou-shoujo-ikusei-keikaku-restart": {
+            "slug": "mahou-shoujo-ikusei-keikaku-restart",
+            "old_slug": null,
+            "title": "Mahou Shoujo Ikusei Keikaku: restart",
+            "anilist_id": 160803,
+            "mal_id": 54344,
+            "aliases": [
+                "魔法少女育成計画 restart"
+            ],
+            "synonyms": [
+                "魔法少女育成計画 restart"
+            ],
+            "year": 2026,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/mahou-shoujo-ikusei-keikaku-restart/s1/ep_{ep}.srt"
                 }
             }
         },
