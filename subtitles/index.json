@@ -838,9 +838,10 @@
             "format": "ONA",
             "seasons": {
                 "s1": {
-                    "count": 1,
+                    "count": 2,
                     "episodes": [
-                        221
+                        221,
+                        222
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/dushi-gu-xian-yi/s1/ep_{ep}.srt"
