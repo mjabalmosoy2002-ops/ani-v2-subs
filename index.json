@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 117,
+    "total_animes": 118,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -2232,6 +2232,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_2670/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_315": {
+            "slug": "sl_315",
+            "old_slug": null,
+            "title": "Elfen Lied",
+            "anilist_id": 226,
+            "mal_id": 226,
+            "aliases": [
+                "エルフェンリート",
+                "elfen-lied-jdjuy"
+            ],
+            "synonyms": [
+                "エルフェンリート",
+                "elfen-lied-jdjuy"
+            ],
+            "year": 2004,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        2
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_315/s1/ep_{ep}.srt"
                 }
             }
         },
