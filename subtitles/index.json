@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 115,
+    "total_animes": 116,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -3377,6 +3377,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_934/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "so-what-s-wrong-with-getting-reborn-as-a-goblin": {
+            "slug": "so-what-s-wrong-with-getting-reborn-as-a-goblin",
+            "old_slug": null,
+            "title": "So What's Wrong with Getting Reborn as a Goblin?",
+            "anilist_id": 209219,
+            "mal_id": 63712,
+            "aliases": [
+                "Tensei Goblin Dakedo Shitsumon Aru?",
+                "転生ゴブリンだけど質問ある？"
+            ],
+            "synonyms": [
+                "Tensei Goblin Dakedo Shitsumon Aru?",
+                "転生ゴブリンだけど質問ある？"
+            ],
+            "year": 2026,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        6
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/so-what-s-wrong-with-getting-reborn-as-a-goblin/s1/ep_{ep}.srt"
                 }
             }
         },
