@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 114,
+    "total_animes": 115,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -1014,6 +1014,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/gachiakuta/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion": {
+            "slug": "hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion",
+            "old_slug": null,
+            "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+            "anilist_id": 207191,
+            "mal_id": 63409,
+            "aliases": [
+                "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
+                "どうも、好きな人に惚れ薬を依頼された魔女です。"
+            ],
+            "synonyms": [
+                "Doumo, Suki na Hito ni Horegusuri wo Irai Sareta Majo desu.",
+                "どうも、好きな人に惚れ薬を依頼された魔女です。"
+            ],
+            "year": 2026,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        9
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/hello-i-am-a-witch-and-my-crush-wants-me-to-make-a-love-potion/s1/ep_{ep}.srt"
                 }
             }
         },
