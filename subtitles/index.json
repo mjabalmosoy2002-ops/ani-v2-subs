@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 112,
+    "total_animes": 113,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -2075,6 +2075,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_1639/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_1772": {
+            "slug": "sl_1772",
+            "old_slug": null,
+            "title": "Restaurant to Another World",
+            "anilist_id": 97617,
+            "mal_id": 34012,
+            "aliases": [
+                "異世界食堂",
+                "restaurant-to-another-world-ngdx8"
+            ],
+            "synonyms": [
+                "異世界食堂",
+                "restaurant-to-another-world-ngdx8"
+            ],
+            "year": 2017,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_1772/s1/ep_{ep}.srt"
                 }
             }
         },
