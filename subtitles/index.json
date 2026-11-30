@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 120,
+    "total_animes": 121,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -817,6 +817,33 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/dreamland/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "dushi-gu-xian-yi": {
+            "slug": "dushi-gu-xian-yi",
+            "old_slug": null,
+            "title": "Dushi Gu Xian Yi",
+            "anilist_id": 185725,
+            "mal_id": 59967,
+            "aliases": [
+                "都市古仙医"
+            ],
+            "synonyms": [
+                "都市古仙医"
+            ],
+            "year": 2024,
+            "release_year": null,
+            "duration": null,
+            "format": "ONA",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        221
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/dushi-gu-xian-yi/s1/ep_{ep}.srt"
                 }
             }
         },
