@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 116,
+    "total_animes": 117,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -2531,6 +2531,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_6191/s2/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_6328": {
+            "slug": "sl_6328",
+            "old_slug": null,
+            "title": "My Star: Season 2",
+            "anilist_id": 166531,
+            "mal_id": 55791,
+            "aliases": [
+                "【推しの子】第2期",
+                "my-star-season-2-cwjwu"
+            ],
+            "synonyms": [
+                "【推しの子】第2期",
+                "my-star-season-2-cwjwu"
+            ],
+            "year": 2024,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s2": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_6328/s2/ep_{ep}.srt"
                 }
             }
         },
