@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 119,
+    "total_animes": 120,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -3204,6 +3204,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_861/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_8700": {
+            "slug": "sl_8700",
+            "old_slug": null,
+            "title": "Welcome to Demon School! Iruma-kun Season 4",
+            "anilist_id": 184492,
+            "mal_id": 60310,
+            "aliases": [
+                "Mairimashita! Iruma-kun 4th Season",
+                "welcome-to-demon-school-iruma-kun-season-4-kiuuj"
+            ],
+            "synonyms": [
+                "Mairimashita! Iruma-kun 4th Season",
+                "welcome-to-demon-school-iruma-kun-season-4-kiuuj"
+            ],
+            "year": 2026,
+            "release_year": null,
+            "duration": 24,
+            "format": "TV",
+            "seasons": {
+                "s4": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_8700/s4/ep_{ep}.srt"
                 }
             }
         },
