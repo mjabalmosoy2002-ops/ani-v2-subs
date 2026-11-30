@@ -2086,23 +2086,30 @@
             "mal_id": 34012,
             "aliases": [
                 "異世界食堂",
-                "restaurant-to-another-world-ngdx8"
+                "restaurant-to-another-world-ngdx8",
+                "Isekai Shokudou",
+                "异世界食堂",
+                "ร้านอาหารต่างโลก"
             ],
             "synonyms": [
                 "異世界食堂",
-                "restaurant-to-another-world-ngdx8"
+                "restaurant-to-another-world-ngdx8",
+                "Isekai Shokudou",
+                "异世界食堂",
+                "ร้านอาหารต่างโลก"
             ],
             "year": 2017,
             "release_year": null,
-            "duration": null,
+            "duration": 24,
             "format": "TV",
             "seasons": {
                 "s1": {
-                    "count": 3,
+                    "count": 4,
                     "episodes": [
                         1,
                         2,
-                        8
+                        8,
+                        9
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_1772/s1/ep_{ep}.srt"
