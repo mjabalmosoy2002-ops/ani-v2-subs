@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 113,
+    "total_animes": 114,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -2762,6 +2762,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_6905/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_7156": {
+            "slug": "sl_7156",
+            "old_slug": null,
+            "title": "Reincarnated as a Sword",
+            "anilist_id": 139587,
+            "mal_id": 49891,
+            "aliases": [
+                "転生したら剣でした",
+                "reincarnated-as-a-sword-eojha"
+            ],
+            "synonyms": [
+                "転生したら剣でした",
+                "reincarnated-as-a-sword-eojha"
+            ],
+            "year": 2022,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        2
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_7156/s1/ep_{ep}.srt"
                 }
             }
         },
