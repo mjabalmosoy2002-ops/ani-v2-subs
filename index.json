@@ -1208,7 +1208,9 @@
                 "Kaguya-sama wa Kokurasetai 3rd Season",
                 "Kaguya-sama: Cuộc Chiến Tỏ Tình - Ultra Romantic",
                 "Госпожа Кагуя: в любви как на войне. Ультраромантика",
-                "Nona Kaguya Ingin Ditembak: Ultra Romantic"
+                "Nona Kaguya Ingin Ditembak: Ultra Romantic",
+                "かぐや様は告らせたい ~天才たちの恋愛頭脳戦~",
+                "kaguya-sama-love-is-war-ultra-romantic-xptpu"
             ],
             "synonyms": [
                 "Kaguya-sama wa Kokurasetai: Ultra Romantic",
@@ -1222,7 +1224,9 @@
                 "Kaguya-sama wa Kokurasetai 3rd Season",
                 "Kaguya-sama: Cuộc Chiến Tỏ Tình - Ultra Romantic",
                 "Госпожа Кагуя: в любви как на войне. Ультраромантика",
-                "Nona Kaguya Ingin Ditembak: Ultra Romantic"
+                "Nona Kaguya Ingin Ditembak: Ultra Romantic",
+                "かぐや様は告らせたい ~天才たちの恋愛頭脳戦~",
+                "kaguya-sama-love-is-war-ultra-romantic-xptpu"
             ],
             "year": 2022,
             "release_year": null,
@@ -1230,10 +1234,11 @@
             "format": "TV",
             "seasons": {
                 "s1": {
-                    "count": 2,
+                    "count": 3,
                     "episodes": [
                         1,
-                        2
+                        2,
+                        11
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/kaguya-sama-love-is-war-ultra-romantic/s1/ep_{ep}.srt"
