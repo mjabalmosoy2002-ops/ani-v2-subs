@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 111,
+    "total_animes": 112,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -2247,6 +2247,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_4425/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_4587": {
+            "slug": "sl_4587",
+            "old_slug": null,
+            "title": "Boruto: Naruto Next Generations",
+            "anilist_id": 97938,
+            "mal_id": 34566,
+            "aliases": [
+                "BORUTO -NARUTO NEXT GENERATIONS-",
+                "boruto-naruto-next-generations-yij2q"
+            ],
+            "synonyms": [
+                "BORUTO -NARUTO NEXT GENERATIONS-",
+                "boruto-naruto-next-generations-yij2q"
+            ],
+            "year": 2017,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_4587/s1/ep_{ep}.srt"
                 }
             }
         },
