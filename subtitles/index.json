@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 110,
+    "total_animes": 111,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -134,6 +134,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/a-returner-s-magic-should-be-special-season-2/special/s2/ep_{ep}.srt"
+                }
+            }
+        },
+        "a-tale-of-the-secret-saint": {
+            "slug": "a-tale-of-the-secret-saint",
+            "old_slug": null,
+            "title": "A Tale of the Secret Saint",
+            "anilist_id": 187402,
+            "mal_id": 61153,
+            "aliases": [
+                "Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu",
+                "転生した大聖女は、聖女であることをひた隠す"
+            ],
+            "synonyms": [
+                "Tensei shita Dai Seijo wa, Seijo de Aru Koto wo Hita Kakusu",
+                "転生した大聖女は、聖女であることをひた隠す"
+            ],
+            "year": 2026,
+            "release_year": null,
+            "duration": null,
+            "format": "ONA",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        10
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/a-tale-of-the-secret-saint/s1/ep_{ep}.srt"
                 }
             }
         },
