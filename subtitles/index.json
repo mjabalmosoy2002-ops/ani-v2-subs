@@ -3400,10 +3400,11 @@
             "format": "TV",
             "seasons": {
                 "s1": {
-                    "count": 2,
+                    "count": 3,
                     "episodes": [
                         6,
-                        7
+                        7,
+                        9
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/so-what-s-wrong-with-getting-reborn-as-a-goblin/s1/ep_{ep}.srt"
