@@ -3148,19 +3148,31 @@
             "mal_id": 61128,
             "aliases": [
                 "勇者パーティを追い出された器用貧乏",
-                "jack-of-all-trades-party-of-none-h9sl8"
+                "jack-of-all-trades-party-of-none-h9sl8",
+                "Yuusha Party wo Oidasareta Kiyou Binbou",
+                "Yuusha Party wo Oidasareta Kiyou Binbou: Party Jijou de Fuyo Jutsushi wo Yatteita Kenshi, Bannou e to Itaru",
+                "勇者パーティを追い出された器用貧乏　～パーティ事情で付与術士をやっていた剣士、万能へと至る～",
+                "เก่งรอบด้านแต่ไร้ทีเด็ด เลยถูกเฉดหัวจากปาร์ตี้ผู้กล้า",
+                "용사 파티에서 쫓겨난 다재무능",
+                "Si Serbabisa Terbuang Ini Akan Bangkit Jua!"
             ],
             "synonyms": [
                 "勇者パーティを追い出された器用貧乏",
-                "jack-of-all-trades-party-of-none-h9sl8"
+                "jack-of-all-trades-party-of-none-h9sl8",
+                "Yuusha Party wo Oidasareta Kiyou Binbou",
+                "Yuusha Party wo Oidasareta Kiyou Binbou: Party Jijou de Fuyo Jutsushi wo Yatteita Kenshi, Bannou e to Itaru",
+                "勇者パーティを追い出された器用貧乏　～パーティ事情で付与術士をやっていた剣士、万能へと至る～",
+                "เก่งรอบด้านแต่ไร้ทีเด็ด เลยถูกเฉดหัวจากปาร์ตี้ผู้กล้า",
+                "용사 파티에서 쫓겨난 다재무능",
+                "Si Serbabisa Terbuang Ini Akan Bangkit Jua!"
             ],
             "year": 2026,
             "release_year": null,
-            "duration": null,
+            "duration": 24,
             "format": "TV",
             "seasons": {
                 "s1": {
-                    "count": 11,
+                    "count": 12,
                     "episodes": [
                         1,
                         2,
@@ -3172,7 +3184,8 @@
                         8,
                         9,
                         10,
-                        11
+                        11,
+                        12
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_8315/s1/ep_{ep}.srt"
