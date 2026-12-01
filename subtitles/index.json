@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 122,
+    "total_animes": 123,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -3672,6 +3672,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/steel-ball-run-jojo-s-bizarre-adventure-stage/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "super-psychic-policeman-chojo": {
+            "slug": "super-psychic-policeman-chojo",
+            "old_slug": null,
+            "title": "Super Psychic Policeman Chojo",
+            "anilist_id": 200294,
+            "mal_id": 62696,
+            "aliases": [
+                "Choujun! Choujou Senpai",
+                "超巡！超条先輩"
+            ],
+            "synonyms": [
+                "Choujun! Choujou Senpai",
+                "超巡！超条先輩"
+            ],
+            "year": 2026,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        9
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/super-psychic-policeman-chojo/s1/ep_{ep}.srt"
                 }
             }
         },
