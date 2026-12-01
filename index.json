@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 121,
+    "total_animes": 122,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -2043,6 +2043,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_1221/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_1315": {
+            "slug": "sl_1315",
+            "old_slug": null,
+            "title": "Fruits Basket 1st Season",
+            "anilist_id": 105334,
+            "mal_id": 38680,
+            "aliases": [
+                "フルーツバスケット 1st season",
+                "fruits-basket-1st-season-g5xnl"
+            ],
+            "synonyms": [
+                "フルーツバスケット 1st season",
+                "fruits-basket-1st-season-g5xnl"
+            ],
+            "year": 2019,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_1315/s1/ep_{ep}.srt"
                 }
             }
         },
