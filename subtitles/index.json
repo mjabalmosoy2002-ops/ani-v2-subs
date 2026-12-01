@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 123,
+    "total_animes": 124,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -703,6 +703,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/classroom-of-the-elite-iv/s4/ep_{ep}.srt"
+                }
+            }
+        },
+        "dark-machine-the-animation": {
+            "slug": "dark-machine-the-animation",
+            "old_slug": null,
+            "title": "DARK MACHINE THE ANIMATION",
+            "anilist_id": 179876,
+            "mal_id": 59415,
+            "aliases": [
+                "DARK MACHINE: The Animation",
+                "DARK MACHINE -The Animation-"
+            ],
+            "synonyms": [
+                "DARK MACHINE: The Animation",
+                "DARK MACHINE -The Animation-"
+            ],
+            "year": 2026,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        8
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/dark-machine-the-animation/s1/ep_{ep}.srt"
                 }
             }
         },
