@@ -373,12 +373,13 @@
             "format": "TV",
             "seasons": {
                 "s3": {
-                    "count": 4,
+                    "count": 5,
                     "episodes": [
                         1,
                         2,
                         3,
-                        4
+                        4,
+                        5
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/as-a-reincarnated-aristocrat-i-ll-use-my-appraisal-skill-to-rise-in-the-world-season-3/s3/ep_{ep}.srt"
