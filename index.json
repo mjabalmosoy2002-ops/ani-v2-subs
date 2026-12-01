@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 124,
+    "total_animes": 125,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -2924,6 +2924,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_6805/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_6820": {
+            "slug": "sl_6820",
+            "old_slug": null,
+            "title": "Blue Lock",
+            "anilist_id": 137822,
+            "mal_id": 49596,
+            "aliases": [
+                "ブルーロック",
+                "blue-lock-xpuwl"
+            ],
+            "synonyms": [
+                "ブルーロック",
+                "blue-lock-xpuwl"
+            ],
+            "year": 2022,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_6820/s1/ep_{ep}.srt"
                 }
             }
         },
