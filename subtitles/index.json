@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 125,
+    "total_animes": 126,
     "animes": {
         "a-certain-dark-item": {
             "slug": "a-certain-dark-item",
@@ -3170,6 +3170,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_7906/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_8151": {
+            "slug": "sl_8151",
+            "old_slug": null,
+            "title": "Hero Without a Class: Who Even Needs Skills?!",
+            "anilist_id": 169969,
+            "mal_id": 56854,
+            "aliases": [
+                "無職の英雄 別にスキルなんか要らなかったんだが",
+                "hero-without-a-class-who-even-needs-skills-7c8un"
+            ],
+            "synonyms": [
+                "無職の英雄 別にスキルなんか要らなかったんだが",
+                "hero-without-a-class-who-even-needs-skills-7c8un"
+            ],
+            "year": 2025,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        2
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_8151/s1/ep_{ep}.srt"
                 }
             }
         },
