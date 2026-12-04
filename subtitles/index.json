@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 5,
+    "total_animes": 6,
     "animes": {
         "firefly-wedding-8nay7n": {
             "slug": "firefly-wedding-8nay7n",
@@ -30,6 +30,53 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/firefly-wedding-8nay7n/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "one-piece-xamk74": {
+            "slug": "one-piece-xamk74",
+            "old_slug": null,
+            "title": "ONE PIECE",
+            "anilist_id": 21,
+            "mal_id": 21,
+            "aliases": [
+                "ワンピース",
+                "海贼王",
+                "וואן פיס",
+                "ون بيس",
+                "วันพีซ",
+                "Vua Hải Tặc",
+                "All'arrembaggio!",
+                "Tutti all'arrembaggio!",
+                "Ντρέηκ, το Κυνήγι του Θησαυρού",
+                "OP",
+                "Ван-Пис"
+            ],
+            "synonyms": [
+                "ワンピース",
+                "海贼王",
+                "וואן פיס",
+                "ون بيس",
+                "วันพีซ",
+                "Vua Hải Tặc",
+                "All'arrembaggio!",
+                "Tutti all'arrembaggio!",
+                "Ντρέηκ, το Κυνήγι του Θησαυρού",
+                "OP",
+                "Ван-Пис"
+            ],
+            "year": 1999,
+            "release_year": null,
+            "duration": 24,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/one-piece-xamk74/s1/ep_{ep}.srt"
                 }
             }
         },
