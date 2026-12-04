@@ -173,9 +173,10 @@
             "format": "TV",
             "seasons": {
                 "s1": {
-                    "count": 1,
+                    "count": 2,
                     "episodes": [
-                        1
+                        1,
+                        23
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/the-exiled-heavy-knight-knows-how-to-game-the-system-fx3zx4/s1/ep_{ep}.srt"
