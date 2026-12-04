@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 2,
+    "total_animes": 3,
     "animes": {
         "firefly-wedding-8nay7n": {
             "slug": "firefly-wedding-8nay7n",
@@ -30,6 +30,41 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/firefly-wedding-8nay7n/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "steel-ball-run-jojo-s-bizarre-adventure-2nd-3rd-stage-r98jbs": {
+            "slug": "steel-ball-run-jojo-s-bizarre-adventure-2nd-3rd-stage-r98jbs",
+            "old_slug": null,
+            "title": "JoJo's Bizarre Adventure: Steel Ball Run 2nd - 3rd STAGE",
+            "anilist_id": 210482,
+            "mal_id": 61469,
+            "aliases": [
+                "JoJo no Kimyou na Bouken: Steel Ball Run - 2nd & 3rd STAGE",
+                "ジョジョの奇妙な冒険 スティール・ボール・ラン 2nd＆3rd STAGE",
+                "JoJo's Bizarre Adventure: Part 7–Steel Ball Run",
+                "SBR",
+                "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE"
+            ],
+            "synonyms": [
+                "JoJo no Kimyou na Bouken: Steel Ball Run - 2nd & 3rd STAGE",
+                "ジョジョの奇妙な冒険 スティール・ボール・ラン 2nd＆3rd STAGE",
+                "JoJo's Bizarre Adventure: Part 7–Steel Ball Run",
+                "SBR",
+                "STEEL BALL RUN JoJo's Bizarre Adventure 2nd - 3rd STAGE"
+            ],
+            "year": 2026,
+            "release_year": null,
+            "duration": 23,
+            "format": "ONA",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        11
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/steel-ball-run-jojo-s-bizarre-adventure-2nd-3rd-stage-r98jbs/s1/ep_{ep}.srt"
                 }
             }
         },
