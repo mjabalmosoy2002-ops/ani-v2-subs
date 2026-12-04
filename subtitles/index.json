@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 7,
+    "total_animes": 8,
     "animes": {
         "bleach-p76y5k": {
             "slug": "bleach-p76y5k",
@@ -114,6 +114,39 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/one-piece-xamk74/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "seirei-gensouki-spirit-chronicles-exsqxj": {
+            "slug": "seirei-gensouki-spirit-chronicles-exsqxj",
+            "old_slug": null,
+            "title": "Seirei Gensouki: Spirit Chronicles",
+            "anilist_id": 126546,
+            "mal_id": 44203,
+            "aliases": [
+                "Seirei Gensouki",
+                "精霊幻想記",
+                "精灵幻想记",
+                "ตำนานวิญญาณแฟนซี"
+            ],
+            "synonyms": [
+                "Seirei Gensouki",
+                "精霊幻想記",
+                "精灵幻想记",
+                "ตำนานวิญญาณแฟนซี"
+            ],
+            "year": 2021,
+            "release_year": null,
+            "duration": 24,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/seirei-gensouki-spirit-chronicles-exsqxj/s1/ep_{ep}.srt"
                 }
             }
         },
