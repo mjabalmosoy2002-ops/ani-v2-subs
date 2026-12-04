@@ -1,7 +1,44 @@
 {
     "schema_version": 4,
-    "total_animes": 6,
+    "total_animes": 7,
     "animes": {
+        "bleach-p76y5k": {
+            "slug": "bleach-p76y5k",
+            "old_slug": null,
+            "title": "Bleach",
+            "anilist_id": 269,
+            "mal_id": 269,
+            "aliases": [
+                "BLEACH",
+                "ブリーチ",
+                "'בליץ",
+                "เทพมรณะ",
+                "بليتش",
+                "Блич"
+            ],
+            "synonyms": [
+                "BLEACH",
+                "ブリーチ",
+                "'בליץ",
+                "เทพมรณะ",
+                "بليتش",
+                "Блич"
+            ],
+            "year": 2004,
+            "release_year": null,
+            "duration": 24,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/bleach-p76y5k/s1/ep_{ep}.srt"
+                }
+            }
+        },
         "firefly-wedding-8nay7n": {
             "slug": "firefly-wedding-8nay7n",
             "old_slug": null,
