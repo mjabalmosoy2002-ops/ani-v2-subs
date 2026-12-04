@@ -59,10 +59,11 @@
             "format": "ONA",
             "seasons": {
                 "s1": {
-                    "count": 2,
+                    "count": 3,
                     "episodes": [
                         4,
-                        5
+                        5,
+                        6
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_8151/s1/ep_{ep}.srt"
