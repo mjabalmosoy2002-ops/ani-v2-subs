@@ -1,0 +1,37 @@
+{
+    "schema_version": 4,
+    "total_animes": 1,
+    "animes": {
+        "firefly-wedding-8nay7n": {
+            "slug": "firefly-wedding-8nay7n",
+            "old_slug": null,
+            "title": "Firefly Wedding",
+            "anilist_id": 205909,
+            "mal_id": 63293,
+            "aliases": [
+                "Hotaru no Yomeiri",
+                "ホタルの嫁入り",
+                "Les Noces des Lucioles"
+            ],
+            "synonyms": [
+                "Hotaru no Yomeiri",
+                "ホタルの嫁入り",
+                "Les Noces des Lucioles"
+            ],
+            "year": 2026,
+            "release_year": null,
+            "duration": 23,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/firefly-wedding-8nay7n/s1/ep_{ep}.srt"
+                }
+            }
+        }
+    }
+}
