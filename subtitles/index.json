@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 9,
+    "total_animes": 10,
     "animes": {
         "bleach-p76y5k": {
             "slug": "bleach-p76y5k",
@@ -152,6 +152,41 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/seirei-gensouki-spirit-chronicles-exsqxj/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "seraph-of-the-end-vampire-reign-sascpv": {
+            "slug": "seraph-of-the-end-vampire-reign-sascpv",
+            "old_slug": null,
+            "title": "Seraph of the End: Vampire Reign",
+            "anilist_id": 20829,
+            "mal_id": 26243,
+            "aliases": [
+                "Owari no Seraph",
+                "終わりのセラフ",
+                "OwaSera",
+                "Seraph of the End: El Reino de los Vampiros",
+                "เทวทูตแห่งโลกมืด"
+            ],
+            "synonyms": [
+                "Owari no Seraph",
+                "終わりのセラフ",
+                "OwaSera",
+                "Seraph of the End: El Reino de los Vampiros",
+                "เทวทูตแห่งโลกมืด"
+            ],
+            "year": 2015,
+            "release_year": null,
+            "duration": 24,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/seraph-of-the-end-vampire-reign-sascpv/s1/ep_{ep}.srt"
                 }
             }
         },
