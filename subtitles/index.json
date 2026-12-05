@@ -1,7 +1,36 @@
 {
     "schema_version": 4,
-    "total_animes": 1,
+    "total_animes": 2,
     "animes": {
+        "black-clover-season-2-pj578y": {
+            "slug": "black-clover-season-2-pj578y",
+            "old_slug": null,
+            "title": "Black Clover Season 2",
+            "anilist_id": 195604,
+            "mal_id": 61967,
+            "aliases": [
+                "Black Clover 2nd Season",
+                "ブラッククローバー 第2期"
+            ],
+            "synonyms": [
+                "Black Clover 2nd Season",
+                "ブラッククローバー 第2期"
+            ],
+            "year": 2026,
+            "release_year": null,
+            "duration": 24,
+            "format": "TV",
+            "seasons": {
+                "s2": {
+                    "count": 1,
+                    "episodes": [
+                        10
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/black-clover-season-2-pj578y/s2/ep_{ep}.srt"
+                }
+            }
+        },
         "seirei-gensouki-spirit-chronicles-season-2-vxw5am": {
             "slug": "seirei-gensouki-spirit-chronicles-season-2-vxw5am",
             "old_slug": null,
