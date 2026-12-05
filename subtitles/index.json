@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 8,
+    "total_animes": 9,
     "animes": {
         "bleach-p76y5k": {
             "slug": "bleach-p76y5k",
@@ -301,6 +301,41 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/the-exiled-heavy-knight-knows-how-to-game-the-system-fx3zx4/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "tougen-anki-nikko-kegon-falls-arc": {
+            "slug": "tougen-anki-nikko-kegon-falls-arc",
+            "old_slug": null,
+            "title": "Tougen Anki: Nikko Kegon Falls Arc",
+            "anilist_id": 204650,
+            "mal_id": 63181,
+            "aliases": [
+                "Tougen Anki: Nikko・Kegon no Taki-hen",
+                "桃源暗鬼 日光・華厳の滝編",
+                "桃源暗鬼 2期",
+                "Tougen Anki Season 2",
+                "Tougen Anki: Arco das Cataratas Kegon em Nikko"
+            ],
+            "synonyms": [
+                "Tougen Anki: Nikko・Kegon no Taki-hen",
+                "桃源暗鬼 日光・華厳の滝編",
+                "桃源暗鬼 2期",
+                "Tougen Anki Season 2",
+                "Tougen Anki: Arco das Cataratas Kegon em Nikko"
+            ],
+            "year": 2026,
+            "release_year": null,
+            "duration": 24,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        10
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/tougen-anki-nikko-kegon-falls-arc/s1/ep_{ep}.srt"
                 }
             }
         }
