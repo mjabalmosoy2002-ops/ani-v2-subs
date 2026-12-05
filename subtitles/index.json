@@ -22,8 +22,9 @@
             "format": "TV",
             "seasons": {
                 "s2": {
-                    "count": 1,
+                    "count": 2,
                     "episodes": [
+                        9,
                         10
                     ],
                     "missing": [],
