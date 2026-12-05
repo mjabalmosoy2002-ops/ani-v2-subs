@@ -141,12 +141,13 @@
             "format": "TV",
             "seasons": {
                 "s1": {
-                    "count": 4,
+                    "count": 5,
                     "episodes": [
                         1,
                         2,
                         3,
-                        4
+                        4,
+                        5
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/seirei-gensouki-spirit-chronicles-exsqxj/s1/ep_{ep}.srt"
