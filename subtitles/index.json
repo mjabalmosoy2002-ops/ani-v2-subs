@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 3,
+    "total_animes": 4,
     "animes": {
         "black-clover-season-2-pj578y": {
             "slug": "black-clover-season-2-pj578y",
@@ -67,6 +67,43 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/magic-repo-man-dumped-by-my-party-i-ll-cash-in-with-a-cute-support-fairy-to-become-the-strongest-2s3z3g/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "overgeared-vc4j78": {
+            "slug": "overgeared-vc4j78",
+            "old_slug": null,
+            "title": "Overgeared",
+            "anilist_id": 212888,
+            "mal_id": 64340,
+            "aliases": [
+                "Tempal: Item no Chikara",
+                "テムパル～アイテムの力～",
+                "템빨",
+                "Temppal",
+                "Tempal - Item no Chikara",
+                "โอเวอร์เกียร์"
+            ],
+            "synonyms": [
+                "Tempal: Item no Chikara",
+                "テムパル～アイテムの力～",
+                "템빨",
+                "Temppal",
+                "Tempal - Item no Chikara",
+                "โอเวอร์เกียร์"
+            ],
+            "year": 2026,
+            "release_year": null,
+            "duration": 24,
+            "format": "ONA",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        11
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/overgeared-vc4j78/s1/ep_{ep}.srt"
                 }
             }
         },
