@@ -93,11 +93,12 @@
             "format": "TV",
             "seasons": {
                 "s2": {
-                    "count": 3,
+                    "count": 4,
                     "episodes": [
                         1,
                         2,
-                        3
+                        3,
+                        4
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/seirei-gensouki-spirit-chronicles-season-2-vxw5am/s2/ep_{ep}.srt"
