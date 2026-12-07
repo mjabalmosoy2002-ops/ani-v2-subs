@@ -1,7 +1,40 @@
 {
     "schema_version": 4,
-    "total_animes": 6,
+    "total_animes": 7,
     "animes": {
+        "aoashi-season-2-w2wfmh": {
+            "slug": "aoashi-season-2-w2wfmh",
+            "old_slug": null,
+            "title": "Ao Ashi 2nd Season",
+            "anilist_id": 191788,
+            "mal_id": 61603,
+            "aliases": [
+                "Aoashi 2nd Season",
+                "アオアシ 第2期",
+                "AOASHI แข้งเด็กหัวใจนักสู้ ซีซัน 2",
+                "Aoashi Season 2"
+            ],
+            "synonyms": [
+                "Aoashi 2nd Season",
+                "アオアシ 第2期",
+                "AOASHI แข้งเด็กหัวใจนักสู้ ซีซัน 2",
+                "Aoashi Season 2"
+            ],
+            "year": 2026,
+            "release_year": null,
+            "duration": 24,
+            "format": "TV",
+            "seasons": {
+                "s2": {
+                    "count": 1,
+                    "episodes": [
+                        10
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/aoashi-season-2-w2wfmh/s2/ep_{ep}.srt"
+                }
+            }
+        },
         "black-clover-season-2-pj578y": {
             "slug": "black-clover-season-2-pj578y",
             "old_slug": null,
