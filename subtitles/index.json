@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 4,
+    "total_animes": 5,
     "animes": {
         "black-clover-season-2-pj578y": {
             "slug": "black-clover-season-2-pj578y",
@@ -144,6 +144,37 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/seirei-gensouki-spirit-chronicles-season-2-vxw5am/s2/ep_{ep}.srt"
+                }
+            }
+        },
+        "tunshi-xingkong-4-mq7x97": {
+            "slug": "tunshi-xingkong-4-mq7x97",
+            "old_slug": null,
+            "title": "Tunshi Xingkong 4",
+            "anilist_id": 166219,
+            "mal_id": 56524,
+            "aliases": [
+                "吞噬星空 第四季",
+                "Swallowed Star 4",
+                "吞噬星空 宇宙篇"
+            ],
+            "synonyms": [
+                "吞噬星空 第四季",
+                "Swallowed Star 4",
+                "吞噬星空 宇宙篇"
+            ],
+            "year": 2023,
+            "release_year": null,
+            "duration": 21,
+            "format": "ONA",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/tunshi-xingkong-4-mq7x97/s1/ep_{ep}.srt"
                 }
             }
         }
