@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 5,
+    "total_animes": 6,
     "animes": {
         "black-clover-season-2-pj578y": {
             "slug": "black-clover-season-2-pj578y",
@@ -30,6 +30,39 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/black-clover-season-2-pj578y/s2/ep_{ep}.srt"
+                }
+            }
+        },
+        "full-clearing-another-world-under-a-goddess-with-zero-believers-9gtske": {
+            "slug": "full-clearing-another-world-under-a-goddess-with-zero-believers-9gtske",
+            "old_slug": null,
+            "title": "Full Clearing Another World under a Goddess with Zero Believers",
+            "anilist_id": 205896,
+            "mal_id": 63292,
+            "aliases": [
+                "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+                "信者ゼロの女神サマと始める異世界攻略",
+                "Clear the World Like a Game with the Zero Believer Goddess",
+                "พิชิตต่างโลกกับท่านเทพธิดาผู้ไร้สาวก"
+            ],
+            "synonyms": [
+                "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+                "信者ゼロの女神サマと始める異世界攻略",
+                "Clear the World Like a Game with the Zero Believer Goddess",
+                "พิชิตต่างโลกกับท่านเทพธิดาผู้ไร้สาวก"
+            ],
+            "year": 2026,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        9
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/full-clearing-another-world-under-a-goddess-with-zero-believers-9gtske/s1/ep_{ep}.srt"
                 }
             }
         },
