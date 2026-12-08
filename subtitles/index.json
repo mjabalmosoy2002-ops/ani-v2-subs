@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 7,
+    "total_animes": 8,
     "animes": {
         "aoashi-season-2-w2wfmh": {
             "slug": "aoashi-season-2-w2wfmh",
@@ -210,6 +210,45 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/seirei-gensouki-spirit-chronicles-season-2-vxw5am/s2/ep_{ep}.srt"
+                }
+            }
+        },
+        "the-apothecary-diaries-season-3-nkpfux": {
+            "slug": "the-apothecary-diaries-season-3-nkpfux",
+            "old_slug": null,
+            "title": "The Apothecary Diaries Season 3",
+            "anilist_id": 195516,
+            "mal_id": 61987,
+            "aliases": [
+                "Kusuriya no Hitorigoto 3rd Season",
+                "薬屋のひとりごと 第3期",
+                "Les Carnets de l'Apothicaire Saison 3",
+                "Die Tagebücher der Apothekerin Season 3",
+                "Diários de uma Apotecária 3ª Temporada",
+                "Монолог фармацевта 3",
+                "Los diarios de la boticaria temporada 3"
+            ],
+            "synonyms": [
+                "Kusuriya no Hitorigoto 3rd Season",
+                "薬屋のひとりごと 第3期",
+                "Les Carnets de l'Apothicaire Saison 3",
+                "Die Tagebücher der Apothekerin Season 3",
+                "Diários de uma Apotecária 3ª Temporada",
+                "Монолог фармацевта 3",
+                "Los diarios de la boticaria temporada 3"
+            ],
+            "year": 2026,
+            "release_year": null,
+            "duration": 24,
+            "format": "TV",
+            "seasons": {
+                "s3": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/the-apothecary-diaries-season-3-nkpfux/s3/ep_{ep}.srt"
                 }
             }
         },
