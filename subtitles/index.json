@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 10,
+    "total_animes": 11,
     "animes": {
         "aoashi-season-2-w2wfmh": {
             "slug": "aoashi-season-2-w2wfmh",
@@ -216,6 +216,37 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/overgeared-vc4j78/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "psyren-9qpamm": {
+            "slug": "psyren-9qpamm",
+            "old_slug": null,
+            "title": "PSYREN",
+            "anilist_id": 204011,
+            "mal_id": 63098,
+            "aliases": [
+                "PSYЯEN",
+                "PSYREN -サイレン-",
+                "САЙРЕН"
+            ],
+            "synonyms": [
+                "PSYЯEN",
+                "PSYREN -サイレン-",
+                "САЙРЕН"
+            ],
+            "year": 2026,
+            "release_year": null,
+            "duration": 24,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/psyren-9qpamm/s1/ep_{ep}.srt"
                 }
             }
         },
