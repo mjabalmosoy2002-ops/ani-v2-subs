@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 8,
+    "total_animes": 9,
     "animes": {
         "aoashi-season-2-w2wfmh": {
             "slug": "aoashi-season-2-w2wfmh",
@@ -254,6 +254,39 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/the-apothecary-diaries-season-3-nkpfux/s3/ep_{ep}.srt"
+                }
+            }
+        },
+        "the-strongest-sage-with-the-weakest-crest-h3h3ge": {
+            "slug": "the-strongest-sage-with-the-weakest-crest-h3h3ge",
+            "old_slug": null,
+            "title": "The Strongest Sage with the Weakest Crest",
+            "anilist_id": 129191,
+            "mal_id": 47161,
+            "aliases": [
+                "Shikkakumon no Saikyou Kenja",
+                "失格紋の最強賢者",
+                "ปราชญ์หนึ่งในใต้หล้ากับตราสุดอัปยศ",
+                "失格纹的最强贤者"
+            ],
+            "synonyms": [
+                "Shikkakumon no Saikyou Kenja",
+                "失格紋の最強賢者",
+                "ปราชญ์หนึ่งในใต้หล้ากับตราสุดอัปยศ",
+                "失格纹的最强贤者"
+            ],
+            "year": 2022,
+            "release_year": null,
+            "duration": 24,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        5
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/the-strongest-sage-with-the-weakest-crest-h3h3ge/s1/ep_{ep}.srt"
                 }
             }
         },
