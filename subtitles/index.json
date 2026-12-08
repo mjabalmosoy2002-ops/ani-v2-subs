@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 9,
+    "total_animes": 10,
     "animes": {
         "aoashi-season-2-w2wfmh": {
             "slug": "aoashi-season-2-w2wfmh",
@@ -97,6 +97,51 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/full-clearing-another-world-under-a-goddess-with-zero-believers-9gtske/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "i-got-a-cheat-skill-in-another-world-and-became-unrivaled-in-the-real-world-too-226zaq": {
+            "slug": "i-got-a-cheat-skill-in-another-world-and-became-unrivaled-in-the-real-world-too-226zaq",
+            "old_slug": null,
+            "title": "I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too",
+            "anilist_id": 153845,
+            "mal_id": 52830,
+            "aliases": [
+                "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta",
+                "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～",
+                "I Got a Cheat Ability in a Different World, and Became Extraordinary Even in the Real World",
+                "Isekai de Cheat Nouryoku Ote ni Shita Ore wa, Genjitsu Sekai o mo Musou Suru",
+                "สกิลโกงไร้เทียมทาน สร้างตำนานในสองโลก: ชีวิตพลิกผันด้วยการอัปเลเวล",
+                "Ganhei um Poder Apelão em Outro Mundo e Agora Sou Imbatível no Mundo Real",
+                "Iseleve",
+                "在异世界获得超强能力的我，在现实世界照样无敌～等级提升改变人生命运",
+                "いせれべ",
+                "Skill Nge-Cheat yang Kudapat di Dunia Lain Juga Membuatku Tanpa Tanding di Dunia Asal"
+            ],
+            "synonyms": [
+                "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta",
+                "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～",
+                "I Got a Cheat Ability in a Different World, and Became Extraordinary Even in the Real World",
+                "Isekai de Cheat Nouryoku Ote ni Shita Ore wa, Genjitsu Sekai o mo Musou Suru",
+                "สกิลโกงไร้เทียมทาน สร้างตำนานในสองโลก: ชีวิตพลิกผันด้วยการอัปเลเวล",
+                "Ganhei um Poder Apelão em Outro Mundo e Agora Sou Imbatível no Mundo Real",
+                "Iseleve",
+                "在异世界获得超强能力的我，在现实世界照样无敌～等级提升改变人生命运",
+                "いせれべ",
+                "Skill Nge-Cheat yang Kudapat di Dunia Lain Juga Membuatku Tanpa Tanding di Dunia Asal"
+            ],
+            "year": 2023,
+            "release_year": null,
+            "duration": 24,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/i-got-a-cheat-skill-in-another-world-and-became-unrivaled-in-the-real-world-too-226zaq/s1/ep_{ep}.srt"
                 }
             }
         },
