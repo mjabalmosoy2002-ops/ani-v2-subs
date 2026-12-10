@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 14,
+    "total_animes": 15,
     "animes": {
         "aoashi-season-2-w2wfmh": {
             "slug": "aoashi-season-2-w2wfmh",
@@ -126,6 +126,39 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/full-clearing-another-world-under-a-goddess-with-zero-believers-9gtske/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "hen-zemi-tv-7d8hgs": {
+            "slug": "hen-zemi-tv-7d8hgs",
+            "old_slug": null,
+            "title": "Hen Zemi (TV)",
+            "anilist_id": 10187,
+            "mal_id": 10187,
+            "aliases": [
+                "変ゼミ (TV)",
+                "Hentai Seiri Seminar",
+                "Hen Semi",
+                "Abnormal Physiology Seminar"
+            ],
+            "synonyms": [
+                "変ゼミ (TV)",
+                "Hentai Seiri Seminar",
+                "Hen Semi",
+                "Abnormal Physiology Seminar"
+            ],
+            "year": 2011,
+            "release_year": null,
+            "duration": 12,
+            "format": "TV_SHORT",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/hen-zemi-tv-7d8hgs/s1/ep_{ep}.srt"
                 }
             }
         },
