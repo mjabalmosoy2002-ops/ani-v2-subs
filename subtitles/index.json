@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 15,
+    "total_animes": 16,
     "animes": {
         "aoashi-season-2-w2wfmh": {
             "slug": "aoashi-season-2-w2wfmh",
@@ -64,6 +64,49 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/black-clover-season-2-pj578y/s2/ep_{ep}.srt"
+                }
+            }
+        },
+        "death-note-vyvvna": {
+            "slug": "death-note-vyvvna",
+            "old_slug": null,
+            "title": "Death Note",
+            "anilist_id": 1535,
+            "mal_id": 1535,
+            "aliases": [
+                "DEATH NOTE",
+                "デスノート",
+                "死亡笔记",
+                "מחברת המוות",
+                "Notatnik śmierci",
+                "Carnet de la Mort",
+                "สมุดโน้ตกระชากวิญญาณ",
+                "مذكرة الموت",
+                "Тетрадь смерти"
+            ],
+            "synonyms": [
+                "DEATH NOTE",
+                "デスノート",
+                "死亡笔记",
+                "מחברת המוות",
+                "Notatnik śmierci",
+                "Carnet de la Mort",
+                "สมุดโน้ตกระชากวิญญาณ",
+                "مذكرة الموت",
+                "Тетрадь смерти"
+            ],
+            "year": 2006,
+            "release_year": null,
+            "duration": 23,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        4
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/death-note-vyvvna/s1/ep_{ep}.srt"
                 }
             }
         },
