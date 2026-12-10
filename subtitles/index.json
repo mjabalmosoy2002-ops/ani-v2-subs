@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 16,
+    "total_animes": 17,
     "animes": {
         "aoashi-season-2-w2wfmh": {
             "slug": "aoashi-season-2-w2wfmh",
@@ -470,6 +470,43 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/the-apothecary-diaries-season-3-nkpfux/s3/ep_{ep}.srt"
+                }
+            }
+        },
+        "the-exiled-heavy-knight-knows-how-to-game-the-system-fx3zx4": {
+            "slug": "the-exiled-heavy-knight-knows-how-to-game-the-system-fx3zx4",
+            "old_slug": null,
+            "title": "The Exiled Heavy Knight Knows How to Game the System",
+            "anilist_id": 180136,
+            "mal_id": 59741,
+            "aliases": [
+                "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
+                "追放された転生重騎士はゲーム知識で無双する",
+                "The Exiled Reincarnated Heavy Knight Is Unrivaled in Game Knowledge",
+                "Juukishi",
+                "Kesatria Kelas Berat Tereinkarnasi yang Diasingkan Jadi Tanpa Tanding Dengan Pengetahuan Gimnya",
+                "เกิดใหม่เป็นอัศวินเกราะหนักผู้ถูกขับไล่แต่ใช้ความรู้จากเกมจนไร้เทียมทาน"
+            ],
+            "synonyms": [
+                "Tsuihou Sareta Tensei Juukishi wa Game Chishiki de Musou Suru",
+                "追放された転生重騎士はゲーム知識で無双する",
+                "The Exiled Reincarnated Heavy Knight Is Unrivaled in Game Knowledge",
+                "Juukishi",
+                "Kesatria Kelas Berat Tereinkarnasi yang Diasingkan Jadi Tanpa Tanding Dengan Pengetahuan Gimnya",
+                "เกิดใหม่เป็นอัศวินเกราะหนักผู้ถูกขับไล่แต่ใช้ความรู้จากเกมจนไร้เทียมทาน"
+            ],
+            "year": 2026,
+            "release_year": null,
+            "duration": 24,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        24
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/the-exiled-heavy-knight-knows-how-to-game-the-system-fx3zx4/s1/ep_{ep}.srt"
                 }
             }
         },
