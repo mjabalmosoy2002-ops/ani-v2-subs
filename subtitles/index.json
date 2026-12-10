@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 12,
+    "total_animes": 13,
     "animes": {
         "aoashi-season-2-w2wfmh": {
             "slug": "aoashi-season-2-w2wfmh",
@@ -64,6 +64,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/black-clover-season-2-pj578y/s2/ep_{ep}.srt"
+                }
+            }
+        },
+        "eyeshield-21-sb58n6": {
+            "slug": "eyeshield-21-sb58n6",
+            "old_slug": null,
+            "title": "Eyeshield 21",
+            "anilist_id": 15,
+            "mal_id": 15,
+            "aliases": [
+                "アイシールド21",
+                "Eyeshield21"
+            ],
+            "synonyms": [
+                "アイシールド21",
+                "Eyeshield21"
+            ],
+            "year": 2005,
+            "release_year": null,
+            "duration": 23,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/eyeshield-21-sb58n6/s1/ep_{ep}.srt"
                 }
             }
         },
