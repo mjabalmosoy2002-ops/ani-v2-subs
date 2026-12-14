@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 18,
+    "total_animes": 19,
     "animes": {
         "aoashi-season-2-w2wfmh": {
             "slug": "aoashi-season-2-w2wfmh",
@@ -438,6 +438,41 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/seirei-gensouki-spirit-chronicles-season-2-vxw5am/s2/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_8151": {
+            "slug": "sl_8151",
+            "old_slug": null,
+            "title": "Hero Without a Class: Who Even Needs Skills?!",
+            "anilist_id": 169969,
+            "mal_id": 56854,
+            "aliases": [
+                "Mushoku no Eiyuu: Betsu ni Skill nanka Ira Nakattan Daga",
+                "無職の英雄 別にスキルなんか要らなかったんだが",
+                "The Hero Who Has No Class. I Don't Need Any Skills, It's Okay. The hero who has no class.",
+                "The Unemployed Hero Does Not Need Something Like Skills",
+                "ผู้กล้าไร้อาชีพ"
+            ],
+            "synonyms": [
+                "Mushoku no Eiyuu: Betsu ni Skill nanka Ira Nakattan Daga",
+                "無職の英雄 別にスキルなんか要らなかったんだが",
+                "The Hero Who Has No Class. I Don't Need Any Skills, It's Okay. The hero who has no class.",
+                "The Unemployed Hero Does Not Need Something Like Skills",
+                "ผู้กล้าไร้อาชีพ"
+            ],
+            "year": 2025,
+            "release_year": null,
+            "duration": 24,
+            "format": "ONA",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        7
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_8151/s1/ep_{ep}.srt"
                 }
             }
         },
