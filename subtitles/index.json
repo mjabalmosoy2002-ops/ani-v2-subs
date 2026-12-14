@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 17,
+    "total_animes": 18,
     "animes": {
         "aoashi-season-2-w2wfmh": {
             "slug": "aoashi-season-2-w2wfmh",
@@ -438,6 +438,37 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/seirei-gensouki-spirit-chronicles-season-2-vxw5am/s2/ep_{ep}.srt"
+                }
+            }
+        },
+        "tank-chair-k5rhp2": {
+            "slug": "tank-chair-k5rhp2",
+            "old_slug": null,
+            "title": "TANK CHAIR",
+            "anilist_id": 209499,
+            "mal_id": 63751,
+            "aliases": [
+                "TANK CHAIR: Sensha Isu",
+                "TANK CHAIR-戦車椅子-",
+                "เข็นล่าฆ่าโหด -TANK CHAIR-"
+            ],
+            "synonyms": [
+                "TANK CHAIR: Sensha Isu",
+                "TANK CHAIR-戦車椅子-",
+                "เข็นล่าฆ่าโหด -TANK CHAIR-"
+            ],
+            "year": 2026,
+            "release_year": null,
+            "duration": 25,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/tank-chair-k5rhp2/s1/ep_{ep}.srt"
                 }
             }
         },
