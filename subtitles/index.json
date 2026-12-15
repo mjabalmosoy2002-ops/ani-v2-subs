@@ -272,8 +272,9 @@
             "format": "TV_SHORT",
             "seasons": {
                 "s1": {
-                    "count": 1,
+                    "count": 2,
                     "episodes": [
+                        9,
                         11
                     ],
                     "missing": [],
