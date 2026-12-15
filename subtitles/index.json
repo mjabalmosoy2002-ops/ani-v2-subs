@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 19,
+    "total_animes": 20,
     "animes": {
         "aoashi-season-2-w2wfmh": {
             "slug": "aoashi-season-2-w2wfmh",
@@ -438,6 +438,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/seirei-gensouki-spirit-chronicles-season-2-vxw5am/s2/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_1103": {
+            "slug": "sl_1103",
+            "old_slug": null,
+            "title": "JUJUTSU KAISEN",
+            "anilist_id": 113415,
+            "mal_id": 40748,
+            "aliases": [
+                "呪術廻戦",
+                "jujutsu-kaisen-tv-8ssye"
+            ],
+            "synonyms": [
+                "呪術廻戦",
+                "jujutsu-kaisen-tv-8ssye"
+            ],
+            "year": 2020,
+            "release_year": null,
+            "duration": 24,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_1103/s1/ep_{ep}.srt"
                 }
             }
         },
