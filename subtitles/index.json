@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 21,
+    "total_animes": 22,
     "animes": {
         "aoashi-season-2-w2wfmh": {
             "slug": "aoashi-season-2-w2wfmh",
@@ -498,6 +498,33 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_1103/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_1642": {
+            "slug": "sl_1642",
+            "old_slug": null,
+            "title": "One Piece",
+            "anilist_id": 21,
+            "mal_id": 21,
+            "aliases": [
+                "one-piece-odmau"
+            ],
+            "synonyms": [
+                "one-piece-odmau"
+            ],
+            "year": 1999,
+            "release_year": null,
+            "duration": 24,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1158
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_1642/s1/ep_{ep}.srt"
                 }
             }
         },
