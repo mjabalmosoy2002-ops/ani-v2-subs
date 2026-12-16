@@ -385,9 +385,10 @@
             "format": "ONA",
             "seasons": {
                 "s1": {
-                    "count": 3,
+                    "count": 4,
                     "episodes": [
                         1,
+                        2,
                         11,
                         12
                     ],
