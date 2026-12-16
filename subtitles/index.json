@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 23,
+    "total_animes": 22,
     "animes": {
         "aoashi-season-2-w2wfmh": {
             "slug": "aoashi-season-2-w2wfmh",
@@ -354,45 +354,6 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/mashle-magic-and-muscles-5hmxea/s1/ep_{ep}.srt"
-                }
-            }
-        },
-        "overgeared-vc4j78": {
-            "slug": "overgeared-vc4j78",
-            "old_slug": null,
-            "title": "Overgeared",
-            "anilist_id": 212888,
-            "mal_id": 64340,
-            "aliases": [
-                "Tempal: Item no Chikara",
-                "テムパル～アイテムの力～",
-                "템빨",
-                "Temppal",
-                "Tempal - Item no Chikara",
-                "โอเวอร์เกียร์"
-            ],
-            "synonyms": [
-                "Tempal: Item no Chikara",
-                "テムパル～アイテムの力～",
-                "템빨",
-                "Temppal",
-                "Tempal - Item no Chikara",
-                "โอเวอร์เกียร์"
-            ],
-            "year": 2026,
-            "release_year": null,
-            "duration": 24,
-            "format": "ONA",
-            "seasons": {
-                "s1": {
-                    "count": 3,
-                    "episodes": [
-                        1,
-                        3,
-                        4
-                    ],
-                    "missing": [],
-                    "path_pattern": "subtitles/overgeared-vc4j78/s1/ep_{ep}.srt"
                 }
             }
         },
