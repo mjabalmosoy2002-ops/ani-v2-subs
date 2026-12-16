@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 2,
+    "total_animes": 3,
     "animes": {
         "black-clover-season-2-pj578y": {
             "slug": "black-clover-season-2-pj578y",
@@ -66,6 +66,29 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/overgeared-vc4j78/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "sl_8151": {
+            "slug": "sl_8151",
+            "old_slug": null,
+            "title": "Hero Without a Class: Who Even Needs Skills?!",
+            "anilist_id": null,
+            "mal_id": null,
+            "aliases": [],
+            "synonyms": [],
+            "year": null,
+            "release_year": null,
+            "duration": null,
+            "format": null,
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        9
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/sl_8151/s1/ep_{ep}.srt"
                 }
             }
         }
