@@ -508,10 +508,32 @@
             "anilist_id": 21,
             "mal_id": 21,
             "aliases": [
-                "one-piece-odmau"
+                "one-piece-odmau",
+                "ワンピース",
+                "海贼王",
+                "וואן פיס",
+                "ون بيس",
+                "วันพีซ",
+                "Vua Hải Tặc",
+                "All'arrembaggio!",
+                "Tutti all'arrembaggio!",
+                "Ντρέηκ, το Κυνήγι του Θησαυρού",
+                "OP",
+                "Ван-Пис"
             ],
             "synonyms": [
-                "one-piece-odmau"
+                "one-piece-odmau",
+                "ワンピース",
+                "海贼王",
+                "וואן פיס",
+                "ون بيس",
+                "วันพีซ",
+                "Vua Hải Tặc",
+                "All'arrembaggio!",
+                "Tutti all'arrembaggio!",
+                "Ντρέηκ, το Κυνήγι του Θησαυρού",
+                "OP",
+                "Ван-Пис"
             ],
             "year": 1999,
             "release_year": null,
@@ -519,11 +541,12 @@
             "format": "TV",
             "seasons": {
                 "s1": {
-                    "count": 3,
+                    "count": 4,
                     "episodes": [
                         1158,
                         1160,
-                        1161
+                        1161,
+                        1162
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/sl_1642/s1/ep_{ep}.srt"
