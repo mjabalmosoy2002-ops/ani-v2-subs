@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 8,
+    "total_animes": 9,
     "animes": {
         "black-clover-season-2-pj578y": {
             "slug": "black-clover-season-2-pj578y",
@@ -280,6 +280,37 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/the-exiled-heavy-knight-knows-how-to-game-the-system-fx3zx4/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "the-strongest-magician-in-the-demon-lord-s-army-was-a-human-djx97v": {
+            "slug": "the-strongest-magician-in-the-demon-lord-s-army-was-a-human-djx97v",
+            "old_slug": null,
+            "title": "The Strongest Magician in the Demon Lord's Army was a Human",
+            "anilist_id": 173584,
+            "mal_id": 57876,
+            "aliases": [
+                "Maou Gun Saikyou no Majutsushi wa Ningen datta",
+                "魔王軍最強の魔術師は人間だった",
+                "Maou-gun Saikyou no Majutsushi wa Ningen datta"
+            ],
+            "synonyms": [
+                "Maou Gun Saikyou no Majutsushi wa Ningen datta",
+                "魔王軍最強の魔術師は人間だった",
+                "Maou-gun Saikyou no Majutsushi wa Ningen datta"
+            ],
+            "year": 2024,
+            "release_year": null,
+            "duration": 24,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/the-strongest-magician-in-the-demon-lord-s-army-was-a-human-djx97v/s1/ep_{ep}.srt"
                 }
             }
         }
