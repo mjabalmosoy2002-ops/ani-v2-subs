@@ -351,8 +351,9 @@
             "format": "TV",
             "seasons": {
                 "s1": {
-                    "count": 10,
+                    "count": 11,
                     "episodes": [
+                        64,
                         65,
                         66,
                         1164,
