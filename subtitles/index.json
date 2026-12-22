@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 10,
+    "total_animes": 11,
     "animes": {
         "black-clover-season-2-pj578y": {
             "slug": "black-clover-season-2-pj578y",
@@ -91,6 +91,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/i-m-dating-a-dark-summoner-zxn3gz/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "isekai-cheat-magician-ajzbgw": {
+            "slug": "isekai-cheat-magician-ajzbgw",
+            "old_slug": null,
+            "title": "Isekai Cheat Magician",
+            "anilist_id": 101547,
+            "mal_id": 37744,
+            "aliases": [
+                "異世界チート魔術師",
+                "ผ่ามิติแหกกฎมนตรา"
+            ],
+            "synonyms": [
+                "異世界チート魔術師",
+                "ผ่ามิติแหกกฎมนตรา"
+            ],
+            "year": 2019,
+            "release_year": null,
+            "duration": 24,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/isekai-cheat-magician-ajzbgw/s1/ep_{ep}.srt"
                 }
             }
         },
