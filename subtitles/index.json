@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 11,
+    "total_animes": 12,
     "animes": {
         "black-clover-season-2-pj578y": {
             "slug": "black-clover-season-2-pj578y",
@@ -200,6 +200,43 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/overgeared-vc4j78/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "ranking-of-kings-qdssw4": {
+            "slug": "ranking-of-kings-qdssw4",
+            "old_slug": null,
+            "title": "Ranking of Kings",
+            "anilist_id": 113717,
+            "mal_id": 40834,
+            "aliases": [
+                "Ousama Ranking",
+                "王様ランキング",
+                "King Ranking",
+                "อันดับพระราชา",
+                "تصنيف الملوك",
+                "國王排名"
+            ],
+            "synonyms": [
+                "Ousama Ranking",
+                "王様ランキング",
+                "King Ranking",
+                "อันดับพระราชา",
+                "تصنيف الملوك",
+                "國王排名"
+            ],
+            "year": 2021,
+            "release_year": null,
+            "duration": 23,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        5
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/ranking-of-kings-qdssw4/s1/ep_{ep}.srt"
                 }
             }
         },
