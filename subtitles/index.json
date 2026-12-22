@@ -1,7 +1,42 @@
 {
     "schema_version": 4,
-    "total_animes": 12,
+    "total_animes": 13,
     "animes": {
+        "ane-wa-yanmama-junyuu-chuu-akyzxx": {
+            "slug": "ane-wa-yanmama-junyuu-chuu-akyzxx",
+            "old_slug": null,
+            "title": "Ane wa Yanmama Junyuu-chuu",
+            "anilist_id": 115138,
+            "mal_id": 41261,
+            "aliases": [
+                "義姉はヤンママ授乳中",
+                "Gishi wa Yanmama Junyuu-chuu",
+                "My Big Sister Is Breastfeeding",
+                "My Former-Delinquent Sister is Breastfeeding",
+                "형수는 양마마 수유중"
+            ],
+            "synonyms": [
+                "義姉はヤンママ授乳中",
+                "Gishi wa Yanmama Junyuu-chuu",
+                "My Big Sister Is Breastfeeding",
+                "My Former-Delinquent Sister is Breastfeeding",
+                "형수는 양마마 수유중"
+            ],
+            "year": 2020,
+            "release_year": null,
+            "duration": 17,
+            "format": "OVA",
+            "seasons": {
+                "special_s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/ane-wa-yanmama-junyuu-chuu-akyzxx/special/s1/ep_{ep}.srt"
+                }
+            }
+        },
         "black-clover-season-2-pj578y": {
             "slug": "black-clover-season-2-pj578y",
             "old_slug": null,
