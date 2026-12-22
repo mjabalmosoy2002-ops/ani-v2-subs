@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 14,
+    "total_animes": 15,
     "animes": {
         "ane-wa-yanmama-junyuu-chuu-akyzxx": {
             "slug": "ane-wa-yanmama-junyuu-chuu-akyzxx",
@@ -510,6 +510,43 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/tunshi-xingkong-4-mq7x97/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "vinland-saga-xuhk3r": {
+            "slug": "vinland-saga-xuhk3r",
+            "old_slug": null,
+            "title": "Vinland Saga",
+            "anilist_id": 101348,
+            "mal_id": 37521,
+            "aliases": [
+                "VINLAND SAGA",
+                "ヴィンランド・サガ",
+                "סאגת וינלנד",
+                "فينلاند ساغا",
+                "สงครามคนทมิฬ",
+                "Сага о Винланде"
+            ],
+            "synonyms": [
+                "VINLAND SAGA",
+                "ヴィンランド・サガ",
+                "סאגת וינלנד",
+                "فينلاند ساغا",
+                "สงครามคนทมิฬ",
+                "Сага о Винланде"
+            ],
+            "year": 2019,
+            "release_year": null,
+            "duration": 24,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/vinland-saga-xuhk3r/s1/ep_{ep}.srt"
                 }
             }
         }
