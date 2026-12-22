@@ -28,9 +28,10 @@
             "format": "OVA",
             "seasons": {
                 "special_s1": {
-                    "count": 1,
+                    "count": 2,
                     "episodes": [
-                        1
+                        1,
+                        2
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/ane-wa-yanmama-junyuu-chuu-akyzxx/special/s1/ep_{ep}.srt"
