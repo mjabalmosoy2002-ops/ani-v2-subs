@@ -267,9 +267,10 @@
             "format": "TV",
             "seasons": {
                 "s1": {
-                    "count": 1,
+                    "count": 2,
                     "episodes": [
-                        5
+                        5,
+                        6
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/ranking-of-kings-qdssw4/s1/ep_{ep}.srt"
