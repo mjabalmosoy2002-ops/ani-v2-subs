@@ -150,7 +150,7 @@
             "format": "TV",
             "seasons": {
                 "s1": {
-                    "count": 9,
+                    "count": 10,
                     "episodes": [
                         1,
                         2,
@@ -160,7 +160,8 @@
                         6,
                         7,
                         8,
-                        9
+                        9,
+                        10
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/isekai-cheat-magician-ajzbgw/s1/ep_{ep}.srt"
