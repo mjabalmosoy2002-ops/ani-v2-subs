@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 15,
+    "total_animes": 16,
     "animes": {
         "ane-wa-yanmama-junyuu-chuu-akyzxx": {
             "slug": "ane-wa-yanmama-junyuu-chuu-akyzxx",
@@ -454,6 +454,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/the-exiled-heavy-knight-knows-how-to-game-the-system-fx3zx4/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "the-healer-who-was-banished-from-his-party-is-in-fact-the-strongest-4295pt": {
+            "slug": "the-healer-who-was-banished-from-his-party-is-in-fact-the-strongest-4295pt",
+            "old_slug": null,
+            "title": "The Healer Who Was Banished From His Party, Is, in Fact, the Strongest",
+            "anilist_id": 174043,
+            "mal_id": 57944,
+            "aliases": [
+                "Party kara Tsuihou sareta Sono Chiyushi, Jitsu wa Saikyou ni Tsuki",
+                "パーティーから追放されたその治癒師、実は最強につき"
+            ],
+            "synonyms": [
+                "Party kara Tsuihou sareta Sono Chiyushi, Jitsu wa Saikyou ni Tsuki",
+                "パーティーから追放されたその治癒師、実は最強につき"
+            ],
+            "year": 2024,
+            "release_year": null,
+            "duration": 23,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/the-healer-who-was-banished-from-his-party-is-in-fact-the-strongest-4295pt/s1/ep_{ep}.srt"
                 }
             }
         },
