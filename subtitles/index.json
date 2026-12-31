@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 17,
+    "total_animes": 18,
     "animes": {
         "ane-wa-yanmama-junyuu-chuu-akyzxx": {
             "slug": "ane-wa-yanmama-junyuu-chuu-akyzxx",
@@ -131,6 +131,45 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/i-m-dating-a-dark-summoner-zxn3gz/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "i-m-quitting-heroing-3zh9jv": {
+            "slug": "i-m-quitting-heroing-3zh9jv",
+            "old_slug": null,
+            "title": "I'm Quitting Heroing",
+            "anilist_id": 140457,
+            "mal_id": 50175,
+            "aliases": [
+                "Yuusha, Yamemasu",
+                "勇者、辞めます",
+                "Yamemasu Tsugi No Shokuba Ha Mao Jo",
+                "yuuyame",
+                "I’m Quitting Heroing: Next Gig Is at the Demon Queen's Castle",
+                "ผมน่ะเลิกเป็นผู้กล้าแล้วครับ",
+                "勇者、辭職不幹了"
+            ],
+            "synonyms": [
+                "Yuusha, Yamemasu",
+                "勇者、辞めます",
+                "Yamemasu Tsugi No Shokuba Ha Mao Jo",
+                "yuuyame",
+                "I’m Quitting Heroing: Next Gig Is at the Demon Queen's Castle",
+                "ผมน่ะเลิกเป็นผู้กล้าแล้วครับ",
+                "勇者、辭職不幹了"
+            ],
+            "year": 2022,
+            "release_year": null,
+            "duration": 24,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        2
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/i-m-quitting-heroing-3zh9jv/s1/ep_{ep}.srt"
                 }
             }
         },
