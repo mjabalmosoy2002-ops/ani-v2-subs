@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 18,
+    "total_animes": 19,
     "animes": {
         "ane-wa-yanmama-junyuu-chuu-akyzxx": {
             "slug": "ane-wa-yanmama-junyuu-chuu-akyzxx",
@@ -499,6 +499,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/the-exiled-heavy-knight-knows-how-to-game-the-system-fx3zx4/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "the-fledgling-demon-lord-s-starter-shop-2w2g4p": {
+            "slug": "the-fledgling-demon-lord-s-starter-shop-2w2g4p",
+            "old_slug": null,
+            "title": "The Fledgling Demon Lord's Starter Shop",
+            "anilist_id": 213497,
+            "mal_id": 64467,
+            "aliases": [
+                "Sudachi no Maoujou",
+                "すだちの魔王城"
+            ],
+            "synonyms": [
+                "Sudachi no Maoujou",
+                "すだちの魔王城"
+            ],
+            "year": 2027,
+            "release_year": null,
+            "duration": null,
+            "format": "ONA",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/the-fledgling-demon-lord-s-starter-shop-2w2g4p/s1/ep_{ep}.srt"
                 }
             }
         },
