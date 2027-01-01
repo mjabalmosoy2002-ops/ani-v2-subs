@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 19,
+    "total_animes": 20,
     "animes": {
         "ane-wa-yanmama-junyuu-chuu-akyzxx": {
             "slug": "ane-wa-yanmama-junyuu-chuu-akyzxx",
@@ -500,6 +500,37 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/the-exiled-heavy-knight-knows-how-to-game-the-system-fx3zx4/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "the-final-boss-prince-is-somehow-obsessed-with-the-chubby-villainess-reincarnated-me-e59573": {
+            "slug": "the-final-boss-prince-is-somehow-obsessed-with-the-chubby-villainess-reincarnated-me-e59573",
+            "old_slug": null,
+            "title": "The Final-Boss Prince is Somehow Obsessed with the Chubby Villainess: Reincarnated Me",
+            "anilist_id": 207782,
+            "mal_id": 63476,
+            "aliases": [
+                "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu",
+                "おデブ悪女に転生したら、なぜかラスボス王子様に執着されています",
+                "When I Reincarnated as a Chubby Villainess, For Some Reason, I'm Being Relentlessly Pursued by the Final Boss Prince!"
+            ],
+            "synonyms": [
+                "Odebu Akujo ni Tensei Shitara, Naze ka Last Boss Ouji-sama ni Shuuchaku Sareteimasu",
+                "おデブ悪女に転生したら、なぜかラスボス王子様に執着されています",
+                "When I Reincarnated as a Chubby Villainess, For Some Reason, I'm Being Relentlessly Pursued by the Final Boss Prince!"
+            ],
+            "year": 2027,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/the-final-boss-prince-is-somehow-obsessed-with-the-chubby-villainess-reincarnated-me-e59573/s1/ep_{ep}.srt"
                 }
             }
         },
