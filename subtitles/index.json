@@ -285,9 +285,10 @@
             "format": "TV",
             "seasons": {
                 "s1": {
-                    "count": 1,
+                    "count": 2,
                     "episodes": [
-                        2
+                        2,
+                        3
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/my-next-life-as-a-villainess-all-routes-lead-to-doom-ma9jaf/s1/ep_{ep}.srt"
