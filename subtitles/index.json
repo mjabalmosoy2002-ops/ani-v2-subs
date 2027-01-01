@@ -1,6 +1,6 @@
 {
     "schema_version": 4,
-    "total_animes": 20,
+    "total_animes": 21,
     "animes": {
         "ane-wa-yanmama-junyuu-chuu-akyzxx": {
             "slug": "ane-wa-yanmama-junyuu-chuu-akyzxx",
@@ -724,6 +724,35 @@
                     ],
                     "missing": [],
                     "path_pattern": "subtitles/vinland-saga-xuhk3r/s1/ep_{ep}.srt"
+                }
+            }
+        },
+        "zombie-no-afureta-sekai-de-ore-dake-ga-osowarenai-6qefnu": {
+            "slug": "zombie-no-afureta-sekai-de-ore-dake-ga-osowarenai-6qefnu",
+            "old_slug": null,
+            "title": "Zombie no Afureta Sekai de Ore dake ga Osowarenai",
+            "anilist_id": 174427,
+            "mal_id": 57990,
+            "aliases": [
+                "ゾンビのあふれた世界で俺だけが襲われない",
+                "I am the only one who is not attacked in the world filled with zombies."
+            ],
+            "synonyms": [
+                "ゾンビのあふれた世界で俺だけが襲われない",
+                "I am the only one who is not attacked in the world filled with zombies."
+            ],
+            "year": 2027,
+            "release_year": null,
+            "duration": null,
+            "format": "TV",
+            "seasons": {
+                "s1": {
+                    "count": 1,
+                    "episodes": [
+                        1
+                    ],
+                    "missing": [],
+                    "path_pattern": "subtitles/zombie-no-afureta-sekai-de-ore-dake-ga-osowarenai-6qefnu/s1/ep_{ep}.srt"
                 }
             }
         }
